@@ -1,0 +1,262 @@
+﻿[
+    {
+        "category":  "creative-visual-ui",
+        "name":  "artistic-experience-director",
+        "folder":  "artistic-experience-director"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "artistic-visual-design",
+        "folder":  "artistic-visual-design"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "artistic-visual-design-pro",
+        "folder":  "artistic-visual-design-pro"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "critique",
+        "folder":  "critique"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "design-brief",
+        "folder":  "design-brief"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "design-taste-frontend",
+        "folder":  "design-taste-frontend"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "gpt-taste",
+        "folder":  "gpt-taste"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "high-end-visual-design",
+        "folder":  "high-end-visual-design"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "industrial-brutalist-ui",
+        "folder":  "industrial-brutalist-ui"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "minimalist-ui",
+        "folder":  "minimalist-ui"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "redesign-existing-projects",
+        "folder":  "redesign-existing-projects"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "stitch-design-taste",
+        "folder":  "stitch-design-taste"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "tweaks",
+        "folder":  "tweaks"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "web-prototype-taste-brutalist",
+        "folder":  "web-prototype-taste-brutalist"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "web-prototype-taste-editorial",
+        "folder":  "web-prototype-taste-editorial"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "web-prototype-taste-soft",
+        "folder":  "web-prototype-taste-soft"
+    },
+    {
+        "category":  "creative-visual-ui",
+        "name":  "wireframe-sketch",
+        "folder":  "wireframe-sketch"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "dashboard",
+        "folder":  "dashboard"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "dating-web",
+        "folder":  "dating-web"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "digital-eguide",
+        "folder":  "digital-eguide"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "docs-page",
+        "folder":  "docs-page"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "gamified-app",
+        "folder":  "gamified-app"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "kanban-board",
+        "folder":  "kanban-board"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "mobile-app",
+        "folder":  "mobile-app"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "mobile-onboarding",
+        "folder":  "mobile-onboarding"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "pm-spec",
+        "folder":  "pm-spec"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "pricing-page",
+        "folder":  "pricing-page"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "saas-landing",
+        "folder":  "saas-landing"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "team-okrs",
+        "folder":  "team-okrs"
+    },
+    {
+        "category":  "web-app-product-templates",
+        "name":  "web-prototype",
+        "folder":  "web-prototype"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "audio-jingle",
+        "folder":  "audio-jingle"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "hatch-pet",
+        "folder":  "hatch-pet"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "hyperframes",
+        "folder":  "hyperframes"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "image-poster",
+        "folder":  "image-poster"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "magazine-poster",
+        "folder":  "magazine-poster"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "motion-frames",
+        "folder":  "motion-frames"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "social-carousel",
+        "folder":  "social-carousel"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "sora",
+        "folder":  "sora"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "sprite-animation",
+        "folder":  "sprite-animation"
+    },
+    {
+        "category":  "media-generation-animation",
+        "name":  "video-shortform",
+        "folder":  "video-shortform"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-core",
+        "folder":  "gsap-core"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-frameworks",
+        "folder":  "gsap-frameworks"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-performance",
+        "folder":  "gsap-performance"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-plugins",
+        "folder":  "gsap-plugins"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-react",
+        "folder":  "gsap-react"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-scrolltrigger",
+        "folder":  "gsap-scrolltrigger"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-timeline",
+        "folder":  "gsap-timeline"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "gsap-utils",
+        "folder":  "gsap-utils"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "threejs",
+        "folder":  "threejs"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "playwright",
+        "folder":  "playwright"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "playwright-interactive",
+        "folder":  "playwright-interactive"
+    },
+    {
+        "category":  "gsap-motion-3d-browser",
+        "name":  "screenshot",
+        "folder":  "screenshot"
+    }
+]
