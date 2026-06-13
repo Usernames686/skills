@@ -1,262 +1,314 @@
 ﻿[
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "artistic-experience-director",
-        "folder":  "artistic-experience-director"
+        "folder":  "creative-visual-ui/artistic-experience-director"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "artistic-visual-design",
-        "folder":  "artistic-visual-design"
+        "folder":  "creative-visual-ui/artistic-visual-design"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "artistic-visual-design-pro",
-        "folder":  "artistic-visual-design-pro"
+        "folder":  "creative-visual-ui/artistic-visual-design-pro"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "critique",
-        "folder":  "critique"
+        "folder":  "creative-visual-ui/critique"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "design-brief",
-        "folder":  "design-brief"
+        "folder":  "creative-visual-ui/design-brief"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "design-taste-frontend",
-        "folder":  "design-taste-frontend"
+        "folder":  "creative-visual-ui/design-taste-frontend"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "gpt-taste",
-        "folder":  "gpt-taste"
+        "folder":  "creative-visual-ui/gpt-taste"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "high-end-visual-design",
-        "folder":  "high-end-visual-design"
+        "folder":  "creative-visual-ui/high-end-visual-design"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "industrial-brutalist-ui",
-        "folder":  "industrial-brutalist-ui"
+        "folder":  "creative-visual-ui/industrial-brutalist-ui"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "minimalist-ui",
-        "folder":  "minimalist-ui"
+        "folder":  "creative-visual-ui/minimalist-ui"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "redesign-existing-projects",
-        "folder":  "redesign-existing-projects"
+        "folder":  "creative-visual-ui/redesign-existing-projects"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "stitch-design-taste",
-        "folder":  "stitch-design-taste"
+        "folder":  "creative-visual-ui/stitch-design-taste"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "tweaks",
-        "folder":  "tweaks"
+        "folder":  "creative-visual-ui/tweaks"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "web-prototype-taste-brutalist",
-        "folder":  "web-prototype-taste-brutalist"
+        "folder":  "creative-visual-ui/web-prototype-taste-brutalist"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "web-prototype-taste-editorial",
-        "folder":  "web-prototype-taste-editorial"
+        "folder":  "creative-visual-ui/web-prototype-taste-editorial"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "web-prototype-taste-soft",
-        "folder":  "web-prototype-taste-soft"
+        "folder":  "creative-visual-ui/web-prototype-taste-soft"
     },
     {
         "category":  "creative-visual-ui",
+        "categoryLabel":  "Creative Visual / UI / High-End Web Design",
         "name":  "wireframe-sketch",
-        "folder":  "wireframe-sketch"
+        "folder":  "creative-visual-ui/wireframe-sketch"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "dashboard",
-        "folder":  "dashboard"
+        "folder":  "web-app-product-templates/dashboard"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "dating-web",
-        "folder":  "dating-web"
+        "folder":  "web-app-product-templates/dating-web"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "digital-eguide",
-        "folder":  "digital-eguide"
+        "folder":  "web-app-product-templates/digital-eguide"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "docs-page",
-        "folder":  "docs-page"
+        "folder":  "web-app-product-templates/docs-page"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "gamified-app",
-        "folder":  "gamified-app"
+        "folder":  "web-app-product-templates/gamified-app"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "kanban-board",
-        "folder":  "kanban-board"
+        "folder":  "web-app-product-templates/kanban-board"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "mobile-app",
-        "folder":  "mobile-app"
+        "folder":  "web-app-product-templates/mobile-app"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "mobile-onboarding",
-        "folder":  "mobile-onboarding"
+        "folder":  "web-app-product-templates/mobile-onboarding"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "pm-spec",
-        "folder":  "pm-spec"
+        "folder":  "web-app-product-templates/pm-spec"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "pricing-page",
-        "folder":  "pricing-page"
+        "folder":  "web-app-product-templates/pricing-page"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "saas-landing",
-        "folder":  "saas-landing"
+        "folder":  "web-app-product-templates/saas-landing"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "team-okrs",
-        "folder":  "team-okrs"
+        "folder":  "web-app-product-templates/team-okrs"
     },
     {
         "category":  "web-app-product-templates",
+        "categoryLabel":  "Web / App / Product Page Templates",
         "name":  "web-prototype",
-        "folder":  "web-prototype"
+        "folder":  "web-app-product-templates/web-prototype"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "audio-jingle",
-        "folder":  "audio-jingle"
+        "folder":  "media-generation-animation/audio-jingle"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "hatch-pet",
-        "folder":  "hatch-pet"
+        "folder":  "media-generation-animation/hatch-pet"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "hyperframes",
-        "folder":  "hyperframes"
+        "folder":  "media-generation-animation/hyperframes"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "image-poster",
-        "folder":  "image-poster"
+        "folder":  "media-generation-animation/image-poster"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "magazine-poster",
-        "folder":  "magazine-poster"
+        "folder":  "media-generation-animation/magazine-poster"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "motion-frames",
-        "folder":  "motion-frames"
+        "folder":  "media-generation-animation/motion-frames"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "social-carousel",
-        "folder":  "social-carousel"
+        "folder":  "media-generation-animation/social-carousel"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "sora",
-        "folder":  "sora"
+        "folder":  "media-generation-animation/sora"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "sprite-animation",
-        "folder":  "sprite-animation"
+        "folder":  "media-generation-animation/sprite-animation"
     },
     {
         "category":  "media-generation-animation",
+        "categoryLabel":  "Image / Video / Audio / Animation Content",
         "name":  "video-shortform",
-        "folder":  "video-shortform"
+        "folder":  "media-generation-animation/video-shortform"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-core",
-        "folder":  "gsap-core"
+        "folder":  "gsap-motion-3d-browser/gsap-core"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-frameworks",
-        "folder":  "gsap-frameworks"
+        "folder":  "gsap-motion-3d-browser/gsap-frameworks"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-performance",
-        "folder":  "gsap-performance"
+        "folder":  "gsap-motion-3d-browser/gsap-performance"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-plugins",
-        "folder":  "gsap-plugins"
+        "folder":  "gsap-motion-3d-browser/gsap-plugins"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-react",
-        "folder":  "gsap-react"
+        "folder":  "gsap-motion-3d-browser/gsap-react"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-scrolltrigger",
-        "folder":  "gsap-scrolltrigger"
+        "folder":  "gsap-motion-3d-browser/gsap-scrolltrigger"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-timeline",
-        "folder":  "gsap-timeline"
+        "folder":  "gsap-motion-3d-browser/gsap-timeline"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "gsap-utils",
-        "folder":  "gsap-utils"
+        "folder":  "gsap-motion-3d-browser/gsap-utils"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "threejs",
-        "folder":  "threejs"
+        "folder":  "gsap-motion-3d-browser/threejs"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "playwright",
-        "folder":  "playwright"
+        "folder":  "gsap-motion-3d-browser/playwright"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "playwright-interactive",
-        "folder":  "playwright-interactive"
+        "folder":  "gsap-motion-3d-browser/playwright-interactive"
     },
     {
         "category":  "gsap-motion-3d-browser",
+        "categoryLabel":  "GSAP / Motion / 3D / Browser Verification",
         "name":  "screenshot",
-        "folder":  "screenshot"
+        "folder":  "gsap-motion-3d-browser/screenshot"
     }
 ]
