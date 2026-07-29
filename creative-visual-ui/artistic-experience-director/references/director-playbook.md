@@ -11,7 +11,8 @@ Load this for full website builds, major redesigns, Awwwards-level briefs, perso
 5. Section Grammar Mutations
 6. Motion System Architecture
 7. Frontend Token System
-8. Bad vs Strong Interventions
+8. Product Design System Layer
+9. Bad vs Strong Interventions
 
 ## 1. Art Direction Inputs
 
@@ -121,7 +122,7 @@ Avoid:
 
 ## 7. Frontend Token System
 
-Create tokens that encode the art direction:
+Create tokens that encode both art direction and product behavior:
 
 ```css
 :root {
@@ -129,7 +130,24 @@ Create tokens that encode the art direction:
   --ink: 244 238 226;
   --accent: 238 82 56;
   --light: 255 219 164;
+  --surface: 18 18 16;
+  --surface-raised: 28 28 25;
+  --text: 244 238 226;
+  --text-muted: 167 158 142;
+  --border: 255 255 255 / 0.12;
+  --focus: 238 82 56;
+  --success: 66 184 131;
+  --warning: 235 178 72;
+  --danger: 236 90 90;
   --rule: 1px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
   --void-ratio: 0.38;
   --crop-force: 0.62;
   --symbol-scale: 1;
@@ -142,12 +160,30 @@ Create tokens that encode the art direction:
 Token rules:
 
 - `--field` and `--light` must create readable staging, not random gradients.
+- Product tokens must cover surface, text, border, accent, semantic state, radius, spacing, focus, and motion.
 - `--void-ratio` protects deliberate emptiness.
 - `--crop-force` must affect masks, image overflow, or hero scale.
 - `--symbol-scale` must affect a semantic glyph/state system.
 - Motion tokens must be shared across components.
+- Tokens fail if they are defined but not used in component rules.
 
-## 8. Bad vs Strong Interventions
+## 8. Product Design System Layer
+
+For serious frontend work, define a system before polishing screens.
+
+| Layer | Required Decision |
+| --- | --- |
+| Design DNA | thesis, audience, brand tension, visual primitives, forbidden defaults |
+| Layout Grammar | grid, density, section rhythm, edge alignment, overflow/crop behavior |
+| Component Grammar | nav, buttons, links, records/cards, inputs, tables/lists, media, overlays |
+| State Grammar | hover, focus, selected, disabled, loading, empty, error, success |
+| Mode Grammar | light/dark or theme rules when supported |
+| Responsive Grammar | breakpoints, stacking, compression, touch targets, text wrapping |
+| Preview Proof | screenshots or static inspection across representative states |
+
+Use DESIGN.md-style documents as implementation contracts only for substantial design-system changes. If the project has no design source of truth and the task changes tokens, components, layout, interaction, or mode behavior, create a concise `DESIGN.md` and build from it. If it already has one, update it only when the design change alters those rules. Do not create documentation for local polish, single-component styling, or exploratory small edits.
+
+## 9. Bad vs Strong Interventions
 
 | Bad | Why It Fails | Strong |
 | --- | --- | --- |
@@ -157,3 +193,5 @@ Token rules:
 | "Added artist names to rationale." | No visible consequence. | Convert each source into a layout, crop, motion, or interaction rule. |
 | "Every section fades in." | Motion is not meaning. | Scroll pins a theatre scene where evidence, masks, and text transform. |
 | "Hero still split but prettier." | Template persists. | Break split with axis collision, foreground scale, or impossible object. |
+| "Generated a style guide but ignored it." | Documentation did not control implementation. | Use tokens and component grammar directly in CSS/components. |
+| "Looks good on desktop only." | Not a product-ready frontend. | Preview mobile, states, overflow, and mode behavior before final. |

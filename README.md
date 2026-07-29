@@ -6,12 +6,12 @@ Personal Codex skill collection, curated into four practical groups.
 
 | Category | Count | Folder |
 | --- | ---: | --- |
-| Creative Visual / UI / High-End Web Design | 17 | [creative-visual-ui](creative-visual-ui/) |
+| Creative Visual / UI / High-End Web Design | 18 | [creative-visual-ui](creative-visual-ui/) |
 | Web / App / Product Page Templates | 13 | [web-app-product-templates](web-app-product-templates/) |
 | Image / Video / Audio / Animation Content | 10 | [media-generation-animation](media-generation-animation/) |
-| GSAP / Motion / 3D / Browser Verification | 12 | [gsap-motion-3d-browser](gsap-motion-3d-browser/) |
+| GSAP / Motion / 3D / Browser Verification | 14 | [gsap-motion-3d-browser](gsap-motion-3d-browser/) |
 
-Total: 52 selected skills.
+Total: 55 selected skills.
 
 ## Creative Visual / UI / High-End Web Design
 
@@ -21,6 +21,7 @@ Total: 52 selected skills.
 - [critique](creative-visual-ui/critique/)
 - [design-brief](creative-visual-ui/design-brief/)
 - [design-taste-frontend](creative-visual-ui/design-taste-frontend/)
+- [finesse-ui](creative-visual-ui/finesse-ui/)
 - [gpt-taste](creative-visual-ui/gpt-taste/)
 - [high-end-visual-design](creative-visual-ui/high-end-visual-design/)
 - [industrial-brutalist-ui](creative-visual-ui/industrial-brutalist-ui/)
@@ -64,6 +65,8 @@ Total: 52 selected skills.
 
 ## GSAP / Motion / 3D / Browser Verification
 
+- [build-immersive-webgl-story](gsap-motion-3d-browser/build-immersive-webgl-story/)
+- [build-webgl-editorial-hero](gsap-motion-3d-browser/build-webgl-editorial-hero/)
 - [gsap-core](gsap-motion-3d-browser/gsap-core/)
 - [gsap-frameworks](gsap-motion-3d-browser/gsap-frameworks/)
 - [gsap-performance](gsap-motion-3d-browser/gsap-performance/)

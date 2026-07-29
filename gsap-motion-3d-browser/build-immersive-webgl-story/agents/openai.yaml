@@ -1,0 +1,4 @@
+interface:
+  display_name: "Immersive WebGL Story"
+  short_description: "Build or adapt cinematic interactive WebGL stories"
+  default_prompt: "Use $build-immersive-webgl-story to create or faithfully adapt a cinematic scroll-driven interactive website for my subject."

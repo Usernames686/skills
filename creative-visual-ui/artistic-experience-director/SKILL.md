@@ -1,6 +1,11 @@
 ---
 name: artistic-experience-director
-description: Use when creating or radically redesigning a website, portfolio, landing page, interactive artifact, visual system, or GSAP motion experience that must feel award-level, art-directed, non-template, emotionally authored, structurally original, and meaningfully artistic rather than merely recolored or decorated.
+description: >
+  Use for highest-intensity frontend art direction: full websites, portfolios, landing pages,
+  interactive artifacts, major redesigns, Awwwards-level experiences, GSAP-rich motion systems,
+  strong brand visual-language extraction, or DESIGN.md-style design systems that must feel
+  authored, non-template, structurally original, and product-grade. For lightweight single-screen
+  design, ordinary UI polish, or local component styling, prefer artistic-visual-design-pro instead.
 ---
 
 # Artistic Experience Director
@@ -14,6 +19,7 @@ The standard is not "pretty." The standard is: could this stand as a small exhib
 ## Load These References Only When Needed
 
 - Read `references/director-playbook.md` for full website builds, major redesigns, Awwwards-level work, GSAP-rich experiences, or when the brief is still visually vague.
+- Read `references/design-system-distillation.md` when the task asks for a design system, brand-inspired frontend, DESIGN.md, design-language extraction, product-grade component grammar, or a major frontend redesign that needs stronger UI rules before coding.
 - Read `references/quality-gates.md` when the user says the result feels generic, AI-made, not artistic, "just colors/cards/fonts," or before claiming a high-stakes redesign is complete.
 - Read `references/research-notes.md` when the user asks what was studied, when citing research, or when adding new reference material.
 
@@ -29,6 +35,30 @@ An artistic web experience is not a page that looks like art. It is an authored 
 6. **Usefulness:** navigation, reading, CTAs, and responsive behavior remain clear.
 
 If the answer to "what is the artwork here?" is only "the colors, fonts, or background," the work is not artistic yet.
+
+## Product-Grade Design System Requirement
+
+Art direction is not enough. Serious frontend work must also behave like a coherent product design system. Before building a full site, brand page, portfolio, high-stakes interface, or major redesign, define a compact **Design System Contract**:
+
+```text
+Design DNA:
+Brand tension:
+Visual primitives:
+Token system:
+Type system:
+Layout grammar:
+Component grammar:
+Interaction grammar:
+Light/dark behavior:
+Responsive behavior:
+Asset policy:
+Forbidden defaults:
+Preview proof:
+```
+
+The contract must be operational. Each line should become CSS variables, component rules, layout decisions, motion choices, image treatment, or testable preview states. Reject vague style words such as premium, clean, modern, sleek, playful, futuristic, or Apple-like unless they are translated into measurable rules.
+
+When using another website or brand as inspiration, distill it into relationships and constraints. Do not clone brand assets, marks, exact copy, proprietary layouts, or a living company's trade dress. Extract reusable grammar: density, rhythm, contrast, component anatomy, spatial hierarchy, motion purpose, content pacing, and interaction affordances.
 
 ## Awwwards-Grade Anatomy
 
@@ -58,7 +88,7 @@ Reject and redesign if any are true:
 
 ## Required Art Direction Contract
 
-Before building or editing, state this compact contract:
+Before substantial building or editing, internally lock this compact contract. State it to the user only when the task is a major redesign, the user asks for a plan/rationale, or the final response needs proof of decisions made:
 
 ```text
 Art thesis:
@@ -66,6 +96,8 @@ Experience form:
 Viewer role:
 Rejected template:
 Structural rupture:
+Design DNA:
+Component grammar:
 Source studies:
 - [source] -> [observed relationship] -> [interface rule]
 - [source] -> [observed relationship] -> [interface rule]
@@ -73,9 +105,10 @@ Source studies:
 Awwwards patterns:
 Motion score:
 Static screenshot promise:
+Preview proof:
 ```
 
-Do not implement until the contract names a structure-changing intervention.
+Do not proceed past planning until the work has a structure-changing intervention, design DNA, and at least one concrete component or layout grammar that can be verified in the built UI. Keep the contract concise for small follow-up edits.
 
 ## Decision Tree
 
@@ -85,8 +118,10 @@ Do not implement until the contract names a structure-changing intervention.
 4. **Reject the obvious template:** name the specific pattern being broken.
 5. **Choose one structural rupture:** axis, stage, atlas, chamber, instrument, impossible object, ritual, field, or archive wall.
 6. **Study three sources:** convert each source into an interface rule.
-7. **Define motion as score:** motion must reveal, measure, collect, transform, stage, or reframe.
-8. **Build static first:** the screenshot must already work before animation.
+7. **Distill product grammar:** define tokens, type, component states, layout density, and responsive behavior before writing broad CSS.
+8. **Define motion as score:** motion must reveal, measure, collect, transform, stage, or reframe.
+9. **Build static first:** the screenshot must already work before animation.
+10. **Preview like a design system:** inspect desktop, mobile, light/dark when supported, and representative component states.
 
 ## Experience Forms
 
@@ -115,10 +150,12 @@ For full-page builds and redesigns:
 - Make navigation, cursor, labels, indexes, or section numbers part of the world.
 - Give the contact/CTA area its own ritual or decision moment.
 - Keep cards only when they behave as specimens, records, objects, or controls. Generic card soup fails.
+- Define a component grammar for buttons, cards/records, nav, inputs, media frames, badges, and CTAs before polishing variants.
+- Define a layout grammar for spacing, density, grid behavior, edge alignment, breakpoints, and intentional overflow.
 
 ## Source Study Protocol
 
-Use artworks as structural research, not style costumes.
+Use artworks, websites, products, and brand systems as structural research, not style costumes.
 
 For each source, write:
 
@@ -143,6 +180,28 @@ Add surreal shapes.
 ```
 
 Safety: do not imitate a living artist's signature style. Extract relationships, constraints, and perceptual devices. Synthesize multiple sources into a new system.
+
+For website/brand sources, use this format:
+
+```text
+[site/brand] -> [visible system relationship] -> [interface rule]
+```
+
+Strong:
+
+```text
+Linear -> dense calm surfaces + crisp status semantics -> use low-chroma fields, sharp hierarchy, tiny state markers, and compact issue-like records
+Nike -> oversized kinetic product drama + direct action -> crop real product imagery aggressively and make CTAs feel like movement commands
+Stripe -> technical trust + color-coded abstraction -> pair clean docs-like components with restrained gradients only where they explain systems
+```
+
+Weak:
+
+```text
+Make it like Linear.
+Use Nike energy.
+Add a Stripe gradient.
+```
 
 ## Awwwards-Level Structural Patterns
 
@@ -184,11 +243,14 @@ Required for rich motion:
 
 - Build semantic HTML and stable static CSS first.
 - Define art tokens before writing major CSS: field, ink, light, accent, grain, rule, void, crop, rhythm, symbol, motion.
+- Define product tokens before component work: surface, text, muted, border, accent, danger/success/warning/info, radius, shadow, spacing, type scale, motion, focus ring.
 - Use real visual assets, canvas, SVG, generated bitmaps, or meaningful material systems when the artifact needs visual richness.
 - Avoid one-note palettes, random orbs, generic bento grids, nested cards, glassmorphism-as-style, stock gradients, and decorative blobs.
 - Use responsive constraints: `aspect-ratio`, grid tracks, min/max sizes, container-relative sizing, and predictable overflow.
 - Text must remain readable and must not overlap incoherently on desktop or mobile.
 - UI controls must look and behave like controls, even in an experimental composition.
+- Build component states, not screenshots only: default, hover/focus, active/selected, disabled, loading, empty, and error states where relevant.
+- For substantial frontend builds, create or update a local `DESIGN.md` only when the project lacks an equivalent design source of truth and the task changes tokens, components, layout, interaction, or mode behavior. Do not create documentation for local polish, single-component styling, or experimental small edits.
 
 ## Redesign Protocol
 
@@ -198,11 +260,12 @@ For an existing site:
 2. Choose an experience form and viewer role.
 3. Pick one structural rupture that changes DOM/layout.
 4. Map three source studies into interface rules.
-5. Replace at least one repeated component pattern.
-6. Build static composition.
-7. Add motion score.
-8. Inspect desktop and mobile screenshots.
-9. If the screenshot still reads as template, repeat from step 3.
+5. Create a Design System Contract and component grammar.
+6. Replace at least one repeated component pattern.
+7. Build static composition.
+8. Add motion score.
+9. Inspect desktop, mobile, and light/dark or representative states when supported.
+10. If the screenshot still reads as template, repeat from step 3.
 
 ## Quality Gate
 
@@ -216,9 +279,10 @@ Before final response, score 1-5:
 | Motion Meaning | Motion changes reading, state, pacing, or memory. |
 | Content Fit | Form matches the person's/product's purpose and audience. |
 | Usability | Navigation, CTA, reading, and responsive behavior remain clear. |
+| System Coherence | Tokens, typography, components, states, and responsive rules feel authored together. |
 | Craft | Spacing, contrast, performance, and screenshots are intentional. |
 
-Fail if Composition, Template Resistance, or Art Consequence is under 4.
+Fail if Composition, Template Resistance, Art Consequence, or System Coherence is under 4.
 
 ## Final Response Contract
 
@@ -233,6 +297,7 @@ Quality gate:
 - Composition:
 - Template Resistance:
 - Art Consequence:
+- System Coherence:
 - Motion Meaning:
 Remaining risks:
 ```

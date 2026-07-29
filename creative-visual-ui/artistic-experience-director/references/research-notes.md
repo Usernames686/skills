@@ -56,6 +56,23 @@ Design rule:
 
 - Build a motion score with shared rules, not isolated animations.
 
+## DESIGN.md And AI-Ready Design Systems
+
+### VoltAgent awesome-design-md
+
+Source: https://github.com/VoltAgent/awesome-design-md
+
+Observed principles:
+
+- A DESIGN.md file is most useful when it turns a website's visible design language into concrete rules an AI agent can follow.
+- Strong entries document brand DNA, color systems, typography, components, layout rules, interaction notes, responsive behavior, and preview files.
+- The paired preview files show that design guidance should be inspectable, not only verbal.
+- The library's value is not brand mimicry; it is the practice of making taste operational through constraints.
+
+Design rule:
+
+- Before major frontend implementation, convert inspiration into a compact design contract with tokens, component grammar, state rules, responsive behavior, forbidden defaults, and preview checks.
+
 ## Art And Experience
 
 ### Conceptual art

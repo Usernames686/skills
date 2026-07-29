@@ -16,10 +16,12 @@ The work fails if any answer is "no":
 8. Does the static screenshot work without animation?
 9. Is the page still readable, navigable, and responsive?
 10. Would a viewer struggle to call it a standard AI template?
+11. Are tokens, typography, layout, components, and states coherent as one system?
+12. Did implementation actually use the stated design system instead of merely describing it?
 
 ## Scorecard
 
-Score 1-5. Fail if Composition, Template Resistance, or Art Consequence is under 4.
+Score 1-5. Fail if Composition, Template Resistance, Art Consequence, or System Coherence is under 4.
 
 | Dimension | 1 | 3 | 5 |
 | --- | --- | --- | --- |
@@ -29,6 +31,7 @@ Score 1-5. Fail if Composition, Template Resistance, or Art Consequence is under
 | Motion Meaning | fade/hover polish | pleasant transitions | motion changes reading, state, hierarchy, or memory |
 | Content Fit | generic copy shell | content present | structure emerges from the user's actual work/product |
 | Usability | confusing | mostly usable | clear navigation, CTA, reading, and responsive behavior |
+| System Coherence | random styling per section | some shared tokens | tokens, type, components, states, and responsive rules form one authored system |
 | Craft | rough/overlapping | acceptable | precise spacing, contrast, performance, and screenshots |
 
 ## Surface-Only Detector
@@ -109,6 +112,9 @@ Check desktop and mobile when possible:
 - Text remains readable over fields, images, masks, or canvas.
 - Pinned sections are not blank in screenshots.
 - Motion-off state still communicates the thesis.
+- Component states are designed: hover/focus/selected/disabled/loading/error where relevant.
+- Light/dark modes, if present, have separate surface hierarchy and contrast checks.
+- Mobile is not a shrunken desktop poster; content order and touch targets remain usable.
 
 ## Final Proof Template
 
@@ -116,6 +122,7 @@ Check desktop and mobile when possible:
 Art thesis proven by:
 Structural rupture proven by:
 Source studies visible in:
+Design system visible in: tokens, typography, component states, and responsive rules actually used in the implementation
 Motion score visible in:
 Screenshots inspected:
 Failed gates repaired:
