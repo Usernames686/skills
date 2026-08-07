@@ -6,10 +6,10 @@ Use this contract for the rendered quality of every output. It applies after the
 
 A polished hero does not excuse a generic page below it.
 
-- Define one display face, one supporting face, and one mono or utility role at most.
+- Define a small, legible set of type roles; add a display, supporting, mono, or utility face only when each has a distinct job.
 - Reuse a consistent spacing rhythm, edge inset, rule treatment, and alignment logic.
 - Carry one recognizable visual motif from the hero into later sections: crop behavior, material edge, line rhythm, aperture, field, or typographic gesture.
-- Limit the full page to two or three section grammars. Vary pace without making every section look like a different website.
+- Use a coherent set of section grammars sized to the content. Vary pace without making every section look like a different website.
 - Let palette changes have a structural reason such as chapter change, content mode, or closing emphasis.
 
 Reject disconnected color bands, arbitrary poster sections, repeated generic cards, and downstream layouts that could belong to any brand.
@@ -32,7 +32,7 @@ Run a squint test and grayscale test on the desktop hero, one middle section, an
 - Keep letter spacing at `0` unless an existing brand system explicitly requires otherwise.
 - Use breakpoint-specific font sizes rather than viewport-width font scaling.
 - Keep body copy readable, normally around `45-70ch`, with a clear contrast step below display type.
-- Ensure the longest word fits with visible breathing room on `390px` width.
+- Ensure the longest word fits with visible breathing room at every declared viewport.
 - Avoid multiple unrelated display treatments, excessive all-caps, and tiny low-contrast utility text.
 
 Typography fails if the page would lose its identity when the WebGL canvas is hidden.
@@ -67,14 +67,14 @@ Inspect three joins: hero to second section, middle transition, and closing tran
 - Horizontal chapters, galleries, or lists must have a clear entry and exit state.
 - Closing sections should resolve the page's visual tension rather than defaulting to an oversized call-to-action block.
 
-## 7. Responsive Composition
+## 7. Viewport Composition
 
-- Inspect at least `1440x900`, `1024x768`, `390x844`, and `360x800` for a full page.
-- Reframe the WebGL camera or UV scale on mobile; do not only reduce render resolution.
-- Preserve the same visual genre and focal order across breakpoints.
+- Inspect `1440x900` by default and every additional viewport declared by the user or project.
+- When mobile is in scope, reframe the WebGL camera or UV scale rather than only reducing render resolution.
+- Preserve the same visual genre and focal order across supported breakpoints.
 - Remove or reorganize secondary chrome before shrinking critical text.
-- Verify every section for overlap, accidental crop, horizontal overflow, and fixed-header collisions.
-- Touch targets remain usable and no hover-only interaction hides required content.
+- Verify every supported section for overlap, accidental crop, horizontal overflow, and fixed-header collisions.
+- On touch surfaces, keep targets usable and never hide required content behind hover-only interaction.
 
 ## 8. Finish Quality
 
@@ -100,9 +100,7 @@ Capture and inspect:
 - desktop hero-to-second-section transition;
 - desktop middle section;
 - desktop closing section;
-- mobile hero;
-- mobile middle section;
-- mobile closing section;
+- hero, middle, and closing states at every additional declared viewport;
 - reduced-motion hero;
 - no-WebGL hero.
 
@@ -114,7 +112,7 @@ Score every dimension from rendered evidence:
 | Typography Craft | Type hierarchy, line breaks, fit, and font loading are deliberate |
 | Visual Material | Primary and downstream visuals have convincing depth and framing |
 | Motion Choreography | Motion has hierarchy, restraint, and meaningful transitions |
-| Responsive Composition | Mobile preserves the concept through intentional recomposition |
+| Viewport Composition | Every supported viewport preserves the concept through intentional recomposition |
 | Finish Quality | States, interactions, assets, fallbacks, and browser behavior are complete |
 
 Every dimension must score at least `4/5`. Do not average away a weak section. If the middle or closing section looks generic, continue refining the page even when the hero passes.

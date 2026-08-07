@@ -15,6 +15,8 @@ The stage may contain one scene, several scenes rendered through one renderer, p
 
 ## Architecture Patterns
 
+Choose architecture from the subject, content, and intended transformation. Do not choose it only by implementation speed.
+
 ### Continuous World
 
 Use one scene and mutable state when the camera travels through a coherent space or one subject transforms continuously.
@@ -31,9 +33,13 @@ Use planes, sprites, mattes, depth maps, displacement, and DOM/SVG overlays for 
 
 Combine 3D with video, image sequences, Canvas 2D, SVG, or DOM. Decide which medium owns each visible layer and synchronize them through explicit state.
 
+### Full-Frame Shader Field
+
+Use raw WebGL2 when one fragment field owns the viewport and no spatial Three.js scene is required. Copy `assets/webgl-field-core.js`, author a project-specific fragment shader, and map scroll through explicit uniforms. Keep typography, navigation, and fallback composition in semantic DOM. Do not run a raw field beside a second full-screen Three.js renderer unless the visual architecture genuinely requires both.
+
 ### Graphic Stage
 
-Use orthographic Three.js, SVG, Canvas 2D, or DOM when the reference is primarily typographic, diagrammatic, or flat. Do not add perspective 3D solely to satisfy the word WebGL.
+Use orthographic Three.js, SVG, Canvas 2D, or DOM when the concept is primarily typographic, diagrammatic, or flat. Do not add perspective 3D solely to satisfy the word WebGL.
 
 ## State Model
 
@@ -95,7 +101,11 @@ Before material polish, verify:
 - **Model-based:** GLB/GLTF products, characters, rooms, or sculpted worlds.
 - **Illustrated:** generated/authored images, sprites, cutouts, depth maps, or texture atlases.
 - **Media:** video, image sequences, animated textures, or recorded material.
-- **Hybrid:** a deliberate combination, often the strongest choice for a highly specific reference.
+- **Hybrid:** a deliberate combination, often the strongest choice for a highly specific subject.
+
+For illustrated, model-based, media, or hybrid work, tag planned assets by visual job: `continuity-anchor`, `opening-world`, `chapter-specific`, `transition-carrier`, `finale`, or `support`. A support primitive does not satisfy an authored role merely because it is visible or animated.
+
+Create or secure composition-defining assets before shader polish. If an asset is still unavailable at blockout, use a silhouette with the intended footprint and record the replacement task in the asset plan. Do not let temporary boxes become the final visual language by inertia.
 
 Inspect asset scale, pivot, texture size, alpha, color space, animation clips, and license before staging.
 
@@ -117,3 +127,4 @@ Use `gsap.matchMedia()` or framework equivalents when scene states differ by vie
 - Dispose geometries, materials, textures, render targets, controls, and triggers.
 - Handle `webglcontextlost`; restore when practical or show the fallback.
 - Avoid allocations, buffer rebuilds, and tween creation inside the render loop.
+- For raw WebGL2, rebuild programs after `webglcontextrestored` or reveal the composed fallback if restoration fails.

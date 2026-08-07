@@ -8,8 +8,8 @@ The work fails if any answer is "no":
 
 1. Can you name the art thesis in one sentence?
 2. Did the thesis alter DOM/layout, not only CSS?
-3. Are at least three source studies converted into interface rules?
-4. Are at least three section grammars different in a full-page build?
+3. Can every major visual decision be traced to content, assets, a reference, domain evidence, or an intentional experiment?
+4. Do major sections use content-appropriate grammars instead of repeating one shell?
 5. Is there one memorable gesture visible in the first viewport?
 6. Does repeated content avoid generic card soup?
 7. Does motion reveal, measure, collect, transform, stage, or reframe?
@@ -21,13 +21,13 @@ The work fails if any answer is "no":
 
 ## Scorecard
 
-Score 1-5. Fail if Composition, Template Resistance, Art Consequence, or System Coherence is under 4.
+Score 1-5. Fail if Composition, Template Resistance, Design Consequence, or System Coherence is under 4.
 
 | Dimension | 1 | 3 | 5 |
 | --- | --- | --- | --- |
 | Composition | default blocks | decent layout | authored focal path and spatial system |
 | Template Resistance | hero/cards/sections | some variation | structure cannot be reduced to common web blocks |
-| Art Consequence | names only | references affect mood | references control layout, interaction, pacing, or content form |
+| Design Consequence | generic rationale | evidence affects mood | content, assets, or references visibly control layout, interaction, pacing, or content form |
 | Motion Meaning | fade/hover polish | pleasant transitions | motion changes reading, state, hierarchy, or memory |
 | Content Fit | generic copy shell | content present | structure emerges from the user's actual work/product |
 | Usability | confusing | mostly usable | clear navigation, CTA, reading, and responsive behavior |
@@ -103,7 +103,7 @@ Required behavior:
 
 ## Screenshot Inspection Checklist
 
-Check desktop and mobile when possible:
+Check the user-declared target viewports and representative states:
 
 - First viewport has one clear focal event.
 - No incoherent overlaps.
@@ -114,14 +114,14 @@ Check desktop and mobile when possible:
 - Motion-off state still communicates the thesis.
 - Component states are designed: hover/focus/selected/disabled/loading/error where relevant.
 - Light/dark modes, if present, have separate surface hierarchy and contrast checks.
-- Mobile is not a shrunken desktop poster; content order and touch targets remain usable.
+- When mobile is in scope, it is recomposed rather than reduced to a shrunken desktop poster.
 
 ## Final Proof Template
 
 ```text
 Art thesis proven by:
 Structural rupture proven by:
-Source studies visible in:
+Evidence basis visible in:
 Design system visible in: tokens, typography, component states, and responsive rules actually used in the implementation
 Motion score visible in:
 Screenshots inspected:

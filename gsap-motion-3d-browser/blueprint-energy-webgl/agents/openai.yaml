@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blueprint Energy WebGL"
+  short_description: "Build blueprint-to-energy WebGL transitions."
+  default_prompt: "Use $blueprint-energy-webgl to turn my supplied technical and activated assets into an original interactive web scene."

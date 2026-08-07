@@ -1,12 +1,22 @@
 ---
 name: build-webgl-editorial-hero
-description: >-
-  Build high-craft editorial WebGL openings and coherent full webpages in two modes: faithfully adapt the visual grammar of a user-supplied URL or screenshot, or create an original subject-driven immersive hero when no reference is supplied. Use for full-screen raymarched fields, generative shader mastheads, cinematic WebGL landing pages, FRONTIER/26-like homepages, premium frontend quality, and requests such as "make the homepage feel like this reference" or "use a similar effect." When a reference is explicit, prioritize structural and material fidelity over unrelated concept invention while avoiding copied branding, text, and proprietary assets.
+description: Build or redesign a high-craft editorial opening and the coherent webpage that follows it using WebGL, Three.js, authored imagery, 2.5D layers, video, image sequences, shaders, Canvas, SVG, or hybrid media. Use when a URL, screenshot, or video defines a first-viewport effect to adapt, or when an original subject needs a cinematic interactive hero. Prioritize first-frame composition, material fidelity, asset specificity, meaningful motion, transition quality, and browser-verified output rather than defaulting to a raymarch shader.
 ---
 
 # Build WebGL Editorial Hero
 
-Build the effect the user asked for. Do not replace a clear reference with a different artistic metaphor merely to appear original.
+Build the opening the subject or reference requires. WebGL is a stage capability, not a required visual style.
+
+## Scope
+
+Use this skill when the first viewport is the defining deliverable:
+
+- a reference-sensitive hero or masthead;
+- a cinematic editorial opening;
+- a full webpage whose visual grammar must grow from that opening;
+- a WebGL, 2.5D, video, image-sequence, or hybrid first-frame interaction.
+
+Use `build-immersive-webgl-story` for original multi-chapter scroll worlds where the entire experience, not only the opening, is the primary problem.
 
 ## Choose The Mode
 
@@ -14,127 +24,151 @@ Build the effect the user asked for. Do not replace a clear reference with a dif
 
 Use when the user supplies a URL, screenshot, video, or existing page and asks for the same, similar, inspired-by, or matching effect.
 
-Preserve the reference's defining relationships: viewport composition, subject scale, visual field, type hierarchy, alignment, material, color behavior, motion pace, chrome density, and transition into the next section. Change branding, copy, exact shapes, and code.
+Preserve the defining relationships: viewport composition, subject scale, focal path, material category, type hierarchy, motion pace, pointer behavior, chrome density, and transition into the next section. Change identity, branding, copy, exact shapes, proprietary assets, and source code.
 
 ### Original Direction Mode
 
-Use when no specific visual reference is supplied. Develop a subject-specific art thesis and original structural concept.
+Use when no specific visual reference is supplied. Define a subject-led world, first-frame event, dominant medium, meaningful transformation, and rejected generic solution.
 
-## Load The Right References
+## Freedom Principle
 
-- Always read [references/quality-rubric.md](references/quality-rubric.md) and [references/webpage-quality-contract.md](references/webpage-quality-contract.md).
-- In Reference Fidelity Mode, inspect the supplied reference directly and read [references/first-viewport-gate.md](references/first-viewport-gate.md). If it uses a centered editorial title over a full-screen luminous raymarched field, also read [references/immersive-editorial-raymarch.md](references/immersive-editorial-raymarch.md).
-- In Original Direction Mode, read [references/design-and-shader-system.md](references/design-and-shader-system.md).
+Keep lifecycle, performance, accessibility, fallbacks, asset correctness, and rendered validation strict. Keep engine, medium, layout, palette, interaction, and art direction open.
 
-Use `assets/webgl-renderer-core.js` as lifecycle plumbing. Use `assets/editorial-raymarch-field.js` only when the extracted reference fingerprint calls for a continuous luminous volumetric field. Neither asset defines the page copy or branding.
+Do not default to raymarching, particles, a glowing object, a dark field, centered monumental type, or pointer distortion. Do not reject those techniques when the reference or subject actually calls for them.
 
-## Reference Fidelity Workflow
+## Inspect Before Building
 
-1. Inspect the repository and render the supplied URL or screenshot at desktop and mobile sizes.
-2. Inspect source code when available to identify whether the effect is WebGL, Three.js, Canvas 2D, video, CSS, or a combination.
-3. Write a compact fingerprint:
+In Reference Fidelity Mode, inspect the reference directly at the user-declared viewport and record matched states:
 
 ```text
-Viewport geometry:
-Primary visual field:
+Viewport and crop:
+Dominant subject or field:
 Type hierarchy and alignment:
-Color and light behavior:
+Material and edge character:
 Motion and pointer behavior:
-Chrome and next-section transition:
-Technical engine:
-Five invariants to preserve:
-Elements that must not be copied:
+Chrome and transition edge:
+Likely media/engine:
+Five relationships to preserve:
+Identity and assets not to copy:
+Matched screenshot states:
 ```
 
-4. Enter `HERO_ONLY`. Implement only the first viewport plus one narrow transition placeholder. Do not design downstream sections yet.
-5. Run the First Viewport Release Gate in [references/first-viewport-gate.md](references/first-viewport-gate.md). Compare reference and implementation at desktop and mobile sizes.
-6. Stay in `HERO_ONLY` while any required dimension scores below `4/5` or any blocking check fails. Correct the hero and repeat the gate.
-7. Enter `FULL_PAGE` only after recording a passing gate. Keep the reference's deliberate composition and extend below the fold using its pacing and density.
-8. Apply the Full-Page Coherence Gate in [references/webpage-quality-contract.md](references/webpage-quality-contract.md). Derive downstream typography, geometry, color, media treatment, and transitions from the opening rather than switching to a separate template.
-9. Adapt the user's subject through copy, palette tuning, field parameters, and supporting content without replacing the core effect.
+In Original Direction Mode, write:
 
-Do not generate three unrelated concepts in this mode. The reference already supplies the primary direction.
+```text
+Subject and audience:
+Viewer role:
+Opening perception:
+Dominant medium:
+First-frame event:
+Meaningful transformation:
+Transition promise:
+Rejected generic solution:
+Target viewports:
+```
 
-## First Viewport Release Rule
+## Select The Medium From The Visible Job
 
-In Reference Fidelity Mode, the first viewport is a blocking deliverable, not one section among many.
+Read [references/media-selection.md](references/media-selection.md) before choosing the engine.
 
-- `HERO_ONLY`: permitted output is the hero, fixed chrome, and a minimal transition edge or ticker needed to judge the viewport.
-- `FULL_PAGE`: permitted only after desktop and mobile hero screenshots pass the release gate.
-- Do not create project grids, feature cards, dashboards, long narrative sections, footers, or polished downstream content while in `HERO_ONLY`.
-- A technically functioning canvas does not pass the gate. Composition, material, typography, motion, readability, responsive framing, and fallback must pass visually.
-- If the user asks only for a hero, stop after the passing gate; do not invent a full page.
+Possible architectures include:
+
+- authored still plus cutouts, depth layers, masks, and parallax;
+- image sequence or video when real temporal detail matters;
+- GLTF or Three.js when camera, inspection, or physical material matters;
+- raw WebGL or shader field when the surface itself is the subject;
+- DOM, SVG, or Canvas when typography, diagram, or graphic state is primary;
+- a hybrid where each visible layer has one explicit owner.
+
+Use `assets/webgl-renderer-core.js` only as lifecycle plumbing for raw WebGL. Use `assets/editorial-raymarch-field.js` and read [references/immersive-editorial-raymarch.md](references/immersive-editorial-raymarch.md) only when the observed fingerprint specifically calls for a continuous luminous volumetric field.
+
+## Asset Standard
+
+Source or create the defining visual early. Prefer user-provided, licensed, generated, or original assets. Inspect dimensions, alpha, crop, color space, loading cost, and fallback.
+
+Do not generate a vague procedural substitute for a product, person, place, artwork, or object that the viewer must inspect. A single still can support 2.5D staging, controlled deformation, parallax, masking, or material response; it cannot honestly provide a full walk cycle, facial performance, or complex physical destruction without additional frames, video, a rig, or a model.
+
+## First Viewport Release Gate
+
+Treat the opening as a blocking deliverable before polishing downstream sections.
+
+1. Build only the hero, fixed chrome, and the minimum transition edge required to judge it.
+2. Capture the reference and implementation at the same declared viewport and state.
+3. Check silhouette, scale, crop, focal hierarchy, material, type, motion, pointer behavior, and transition.
+4. Correct the three largest perceptual deltas.
+5. Repeat until the opening passes [references/first-viewport-gate.md](references/first-viewport-gate.md).
+6. Build the rest of the page only after the hero is stable.
+
+If the user asks only for a hero, stop after it passes. Do not invent downstream sections.
 
 ## Original Direction Workflow
 
-1. Inspect the repository, content, assets, framework, and browser tooling.
-2. Define world, viewer role, thesis, tension, rejected template, structural rupture, scene semantics, motion job, and static poster promise.
-3. Generate three incompatible concepts with different structures and engines.
-4. Select the concept with the strongest content fit and memorable first-frame gesture.
-5. Build a composed static state before motion.
-6. Make pointer, scroll, or content state reveal, measure, transform, stage, or reframe meaning.
-7. Complete the transition into the next content grammar and apply [references/webpage-quality-contract.md](references/webpage-quality-contract.md) before shipping.
+1. Inspect repository, content, assets, framework, and browser tools.
+2. Consider at least two structurally different directions when the brief is open; do not create concept theater when one direction is already implied.
+3. Select the strongest content-to-medium relationship.
+4. Build the static poster frame before motion.
+5. Add one primary interaction whose job is reveal, inspect, compare, transform, stage, or reframe.
+6. Complete the transition into the next content grammar.
+7. Apply [references/webpage-quality-contract.md](references/webpage-quality-contract.md) when building beyond the hero.
 
-## Immersive Editorial Field Contract
+Read [references/design-and-shader-system.md](references/design-and-shader-system.md) only when original concept divergence or shader design is genuinely needed.
 
-When the reference matches the verified FRONTIER/26-style opening:
+## Motion And Process Depth
 
-- Fill the viewport with one continuous raymarched material field. Do not substitute diagrams, tubes, node graphs, particles, dashboards, or isolated 3D objects.
-- Center a two- or three-line editorial headline over the field. Use one emphasized italic or lighter line to create rhythm.
-- Let the title dominate the first frame; keep kicker, body copy, labels, and navigation small.
-- Use broad, slow-moving surfaces with smooth normal lighting, soft Fresnel edges, fog, vignette, and a restrained contrast scrim.
-- Keep pointer response subtle and inertial. The background should breathe, not chase the cursor.
-- Stage headline lines through clipped upward reveals with a small stagger.
-- Use sparse fixed chrome, a scroll cue, and a narrow ticker or content edge as the transition below the hero.
-- Preserve the same centered reading order on mobile while reducing type size and label density.
+A process should have named states, not one shallow continuous wobble:
+
+```text
+Entry:
+Activation:
+Transformation:
+Resolution:
+Reverse-scroll behavior:
+Reduced-motion state:
+```
+
+Use scroll, pointer, time, or content state according to the causal relationship. Ink, mask, aperture, controlled explosion, image sequence, camera travel, displacement, type motion, or object transformation may all be valid. Avoid using blur as the main evidence that something is happening.
+
+Keep the static opening, an intermediate state, and the resolved state composed as still frames. When motion depends on unavailable frames or rigging, redesign around the asset instead of faking anatomy.
 
 ## Shared Technical Contract
 
-- Use WebGL2 with a full-screen triangle for fragment-shader fields.
-- Pass resolution, time, smoothed pointer, scroll, and optional state uniforms.
-- Cap DPR, render scale, and iteration budgets.
-- Resize buffers only when dimensions change.
-- Stop rendering offscreen and while the document is hidden.
-- Handle context loss and WebGL absence with a composed fallback.
-- Honor `prefers-reduced-motion` with a strong static state.
-- Keep critical copy visible before JavaScript loads.
-- Verify nonblank rendering from screenshot-region pixel variance, not context creation or post-composite `readPixels` alone.
+- Use one renderer and one controlled loop unless architecture requires otherwise.
+- Pass explicit state such as resolution, time, pointer, scroll, scene, and media time.
+- Cap DPR, texture size, render scale, and iteration budgets.
+- Resize only when dimensions change.
+- Pause hidden and offscreen work.
+- Handle context loss and asset failure.
+- Keep critical copy visible before JavaScript.
+- Provide a composed reduced-motion and no-WebGL state.
+- Verify nonblank rendering from screenshots and visible pixel variation, not context creation alone.
+- Keep pointer effects smoothed and subordinate unless direct manipulation is the concept.
 
-## Webpage Craft Contract
+## Full-Page Continuity
 
-- One page uses one authored visual system. Downstream sections may change pace or color, but must inherit recognizable type roles, spacing logic, geometry, and motion behavior from the opening.
-- Treat typography as composition: load the intended fonts, use deliberate line breaks, preserve optical hierarchy, and inspect the longest line at every target viewport.
-- Primary visuals must have material depth and intentional framing. Do not use generic gradients, random geometry, or placeholder canvases as substitutes for art direction.
-- Use one motion hierarchy and easing family. Motion stages attention; it does not make every element announce itself.
-- Mobile is a recomposition, not a scaled screenshot. Preserve the memorable gesture while changing crop, density, and reading order where needed.
-- Finish states matter: navigation, hover/focus, loading, reduced motion, no-WebGL, long copy, and section transitions must all look designed.
-- Run the Full-Page Coherence Gate in [references/webpage-quality-contract.md](references/webpage-quality-contract.md) on rendered screenshots.
+When the task extends below the hero:
+
+- carry recognizable type roles, edge logic, asset treatment, and motion hierarchy;
+- let later sections change pace without becoming unrelated templates;
+- make the second section answer the promise of the opening;
+- give the closing a resolution rather than a generic oversized CTA;
+- verify downstream assets and interactions with the same care as the hero.
 
 ## Failure Conditions
 
-Reference Fidelity Mode fails when:
+Revise when:
 
-- Downstream sections are designed or polished before the First Viewport Release Gate passes.
-- The agent proceeds to `FULL_PAGE` without recording desktop and mobile screenshots and gate scores.
-- The first viewport no longer resembles the reference's structural or material grammar.
-- A continuous volumetric field is replaced by a literal diagram, instrument, graph, tube network, line weave, or unrelated metaphor.
-- Centered monumental typography becomes a split layout, poster grid, dashboard, or scattered type composition.
-- The reference's slow cinematic movement becomes busy interaction or data animation.
-- The palette, lighting, scale, or chrome density changes enough to create a different genre.
-- The agent claims inspiration without showing a rendered side-by-side or clearly comparable screenshots.
-
-Original Direction Mode fails when the result is a generic hero, decorative shader, left-copy/right-visual split, card stack, or interchangeable topic shell.
-
-Both modes fail when mobile overlaps, the canvas is blank, copy is unreadable, the fallback is empty, assets fail, or the console contains shader errors.
-
-Both modes also fail when the hero is polished but the rest of the page becomes a generic card stack, arbitrary color bands, unrelated poster layouts, filler copy, or visually disconnected sections.
+- a specific reference is replaced with an unrelated artistic metaphor;
+- the engine category changes the visible genre;
+- a shader is technically impressive but the first frame is generic;
+- a real subject is replaced by fog, bloom, particles, gradients, or primitive geometry;
+- the title, chrome, and visual field compete without hierarchy;
+- the interaction is only shallow drift, blur, or cursor chasing;
+- downstream sections become card stacks or unrelated poster bands;
+- the canvas is blank, assets fail, copy overlaps, or the fallback is empty;
+- quality is claimed without matched screenshots.
 
 ## Final Gate
 
-Capture at least `1440x900` and `390x844`.
+Use [references/quality-rubric.md](references/quality-rubric.md). Inspect the user-declared desktop or device viewports, opening, interaction state, transition, reduced motion, fallback, console, assets, and build.
 
-- In Reference Fidelity Mode, pass the First Viewport Release Gate before evaluating or building the rest of the page. Reference Grammar Fidelity, Material Fidelity, Composition Fidelity, Typography Fidelity, and Motion Fidelity must each score at least 4/5.
-- In Original Direction Mode, Composition, Template Resistance, Art Consequence, Content Fit, and System Coherence must each score at least 4/5.
-- For any full webpage, Full-Page Coherence, Typography Craft, Visual Material, Motion Choreography, Responsive Composition, and Finish Quality must each score at least 4/5 under the webpage quality contract.
-
-Report the selected mode, extracted fingerprint or art thesis, the recorded `HERO_ONLY -> FULL_PAGE` gate result when applicable, files changed, screenshots inspected, scores, and remaining risks. Do not claim fidelity or artistic quality from intent alone.
+Report the mode, fingerprint or original brief, selected medium, first-viewport gate result, key files, screenshots or states inspected, build result, and remaining asset or fidelity limits.

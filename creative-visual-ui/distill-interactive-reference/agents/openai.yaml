@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distill Interactive Reference"
+  short_description: "Preserve reference impact in an original web experience"
+  default_prompt: "Use $distill-interactive-reference to preserve this reference's experiential force while building a materially original web experience for my subject."

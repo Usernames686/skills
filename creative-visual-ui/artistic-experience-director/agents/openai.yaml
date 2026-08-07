@@ -1,3 +1,4 @@
-display_name: Artistic Experience Director
-short_description: Directs highest-intensity web experiences with art thesis, DESIGN.md-style system rules, structural rupture, motion score, and verification gates.
-default_prompt: Use artistic-experience-director for a major website, portfolio, landing page, interactive artifact, or design-system redesign. Internally lock an art thesis, experience form, viewer role, rejected template, source-study interface rules, Design System Contract, component grammar, structural rupture, Awwwards patterns, GSAP motion score, static screenshot promise, preview proof, and verification evidence.
+interface:
+  display_name: "Artistic Experience Director"
+  short_description: "Direct complete authored web experiences"
+  default_prompt: "Use $artistic-experience-director to direct and build this complete web experience with a content-led architecture, authored media system, coherent motion language, and visual-delta validation."

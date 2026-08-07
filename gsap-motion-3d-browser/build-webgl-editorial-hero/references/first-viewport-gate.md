@@ -26,10 +26,7 @@ It may not contain polished project sections, card systems, feature grids, dashb
 
 ## Required Evidence
 
-Capture both the reference and implementation at:
-
-- desktop: `1440x900`;
-- mobile: `390x844`.
+Capture both the reference and implementation at the same user-declared viewports. Use `1440x900` as the default desktop proof. Add `390x844` only when mobile is in scope or the reference includes a mobile composition.
 
 Also inspect:
 
@@ -38,7 +35,7 @@ Also inspect:
 - one forced no-WebGL fallback frame;
 - the bottom `10-15%` of the hero showing its transition edge.
 
-Keep the four first-viewport screenshots directly comparable. Use the same viewport dimensions and avoid comparing screenshots at different scroll positions.
+Keep paired first-viewport screenshots directly comparable. Use the same viewport dimensions and avoid comparing screenshots at different scroll positions.
 
 ## Blocking Checks
 
@@ -49,7 +46,7 @@ Every answer must be yes:
 3. Are chrome density, supporting copy, and labels subordinate in the same way?
 4. Does the implementation preserve the reference's light behavior, contrast distribution, and material softness?
 5. Is motion in the same intensity range rather than merely present?
-6. Does mobile preserve the same visual genre and reading order?
+6. At every declared viewport, does the composition preserve the intended visual genre and reading order?
 7. Does the longest word fit with deliberate breathing room?
 8. Is the canvas nonblank with no incoherent overlap or horizontal overflow?
 9. Is reduced motion composed rather than frozen at an accidental frame?
@@ -78,8 +75,7 @@ Record this before entering `FULL_PAGE`:
 ```text
 FIRST VIEWPORT RELEASE GATE
 Reference inspected: yes/no
-Desktop screenshots: reference path | implementation path
-Mobile screenshots: reference path | implementation path
+Matched screenshots: viewport | reference path | implementation path
 Reference Grammar Fidelity: /5
 Material Fidelity: /5
 Composition Fidelity: /5

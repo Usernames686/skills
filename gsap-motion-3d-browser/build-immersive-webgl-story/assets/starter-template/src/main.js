@@ -26,8 +26,18 @@ const lenis = new Lenis({
   smoothWheel: !reducedMotion.matches,
 });
 
-lenis.on("scroll", ScrollTrigger.update);
-gsap.ticker.add((time) => lenis.raf(time * 1000));
+let disposed = false;
+
+function updateScrollTrigger() {
+  ScrollTrigger.update();
+}
+
+function advanceLenis(time) {
+  if (!disposed) lenis.raf(time * 1000);
+}
+
+lenis.on("scroll", updateScrollTrigger);
+gsap.ticker.add(advanceLenis);
 gsap.ticker.lagSmoothing(0);
 
 const scene = new THREE.Scene();
@@ -62,7 +72,7 @@ function updateSize() {
 
   camera.aspect = width / height;
   camera.updateProjectionMatrix();
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, dprCap));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, dprCap));
   renderer.setSize(width, height, false);
 }
 
@@ -71,7 +81,7 @@ function render() {
   renderer.render(scene, camera);
 }
 
-ScrollTrigger.create({
+const storyTrigger = ScrollTrigger.create({
   trigger: "[data-story]",
   start: "top top",
   end: "bottom bottom",
@@ -82,35 +92,63 @@ ScrollTrigger.create({
 });
 
 let resizeFrame = 0;
-window.addEventListener(
-  "resize",
-  () => {
-    cancelAnimationFrame(resizeFrame);
-    resizeFrame = requestAnimationFrame(() => {
-      updateSize();
-      ScrollTrigger.refresh();
-    });
-  },
-  { passive: true },
-);
+function handleResize() {
+  cancelAnimationFrame(resizeFrame);
+  resizeFrame = requestAnimationFrame(() => {
+    updateSize();
+    ScrollTrigger.refresh();
+  });
+}
 
-canvas.addEventListener("webglcontextlost", (event) => {
+function handleContextLost(event) {
   event.preventDefault();
   document.documentElement.classList.add("no-webgl");
   renderer?.setAnimationLoop(null);
-});
+}
 
-canvas.addEventListener("webglcontextrestored", () => {
+function handleContextRestored() {
+  if (disposed) return;
   document.documentElement.classList.remove("no-webgl");
   updateSize();
   renderer?.setAnimationLoop(render);
-});
+}
 
-document.addEventListener("visibilitychange", () => {
+function handleVisibilityChange() {
   if (!renderer) return;
   renderer.setAnimationLoop(document.hidden ? null : render);
-});
+}
 
-document.fonts?.ready.then(() => ScrollTrigger.refresh());
+function refreshAfterFontsLoad() {
+  if (!disposed) ScrollTrigger.refresh();
+}
+
+function cleanup() {
+  if (disposed) return;
+  disposed = true;
+
+  cancelAnimationFrame(resizeFrame);
+  window.removeEventListener("resize", handleResize);
+  window.removeEventListener("beforeunload", cleanup);
+  canvas.removeEventListener("webglcontextlost", handleContextLost);
+  canvas.removeEventListener("webglcontextrestored", handleContextRestored);
+  document.removeEventListener("visibilitychange", handleVisibilityChange);
+
+  lenis.off("scroll", updateScrollTrigger);
+  gsap.ticker.remove(advanceLenis);
+  storyTrigger.kill();
+  lenis.destroy();
+
+  renderer?.setAnimationLoop(null);
+  renderer?.dispose();
+  renderer = null;
+}
+
+window.addEventListener("resize", handleResize, { passive: true });
+window.addEventListener("beforeunload", cleanup);
+canvas.addEventListener("webglcontextlost", handleContextLost);
+canvas.addEventListener("webglcontextrestored", handleContextRestored);
+document.addEventListener("visibilitychange", handleVisibilityChange);
+
+document.fonts?.ready.then(refreshAfterFontsLoad);
 updateSize();
 renderer?.setAnimationLoop(render);

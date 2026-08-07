@@ -28,7 +28,7 @@ Start every serious design with five inputs:
 
 ## 2. Composition Archetypes
 
-Choose one primary archetype. It must alter DOM/layout, not only CSS.
+Choose one dominant archetype or a deliberate sequence of compatible archetypes. Use it only when it improves the content structure, and let it alter DOM/layout rather than only CSS.
 
 | Archetype | Use For | Required Structure | Motion Fit |
 | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ Use these as relationships to extract, not surfaces to copy.
 
 ## 5. Section Grammar Mutations
 
-Use at least three major grammars in a full site:
+Use enough major grammars to serve the content without repeating one generic shell:
 
 | Section | Template Smell | Mutation |
 | --- | --- | --- |
@@ -106,7 +106,7 @@ Screenshot-safe state:
 
 Use:
 
-- One master entrance timeline.
+- Use a master entrance timeline only when the opening benefits from shared choreography.
 - Section timelines for pinned or staged areas.
 - `ScrollTrigger.matchMedia()` or equivalent responsive setup when layout changes by viewport.
 - CSS variables for values that need to affect canvas, masks, light, or fields.
@@ -126,6 +126,7 @@ Create tokens that encode both art direction and product behavior:
 
 ```css
 :root {
+  /* Illustrative values only; derive real tokens from the subject. */
   --field: 18 18 16;
   --ink: 244 238 226;
   --accent: 238 82 56;
@@ -194,4 +195,4 @@ Use DESIGN.md-style documents as implementation contracts only for substantial d
 | "Every section fades in." | Motion is not meaning. | Scroll pins a theatre scene where evidence, masks, and text transform. |
 | "Hero still split but prettier." | Template persists. | Break split with axis collision, foreground scale, or impossible object. |
 | "Generated a style guide but ignored it." | Documentation did not control implementation. | Use tokens and component grammar directly in CSS/components. |
-| "Looks good on desktop only." | Not a product-ready frontend. | Preview mobile, states, overflow, and mode behavior before final. |
+| "Looks good only in one unchecked viewport." | The declared delivery surface is not verified. | Preview the requested viewports, states, overflow, and mode behavior before final. |

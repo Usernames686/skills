@@ -1,102 +1,135 @@
 ---
 name: artistic-visual-design
-description: Use when a visual artifact, website, app screen, poster, deck, brand page, or interface needs art-led direction, anti-generic composition, artwork-derived visual rules, or critique of template-like AI visual habits. For serious website or portfolio redesigns, prefer artistic-visual-design-pro or artistic-experience-director when available.
+description: Develop or critique art-led visual direction for a single artifact, screen, poster, deck, brand surface, or early interface concept. Use when Codex needs to diagnose generic visual habits, translate content or references into composition rules, choose a visual medium, or provide a bounded design direction before implementation. Prefer artistic-visual-design-pro for substantial coded redesigns and artistic-experience-director for complete multi-section web experiences.
 ---
 
 # Artistic Visual Design
 
-## Core Standard
+Create a visual point of view that belongs to the subject. Do not turn this skill into a fixed aesthetic recipe.
 
-Art direction must change perception, not just surface. If the result only changes palette, font, rounded corners, cards, gradients, grain, or decorative backgrounds, it fails.
+## Scope
 
-For full web builds, portfolios, landing pages, and GSAP motion systems, use `artistic-visual-design-pro` or `artistic-experience-director` when available.
+Use this skill for direction, critique, and bounded visual decisions:
 
-## Required Contract
+- one screen, poster, deck page, brand frame, or interface concept;
+- critique of an existing visual artifact or screenshot;
+- translating a mood, artwork, product, or body of content into usable visual rules;
+- choosing the right visual medium before a larger implementation begins.
 
-Before designing, state:
+Route substantial implementation to `artistic-visual-design-pro`. Route full websites, portfolios, multi-scene experiences, and system-wide redesigns to `artistic-experience-director`.
+
+## Freedom Principle
+
+Keep creative choices high freedom and quality checks low freedom.
+
+Do not require a particular artist, number of references, color family, layout rupture, WebGL effect, or interaction pattern. Require only that decisions are traceable to the subject, audience, available assets, and intended use.
+
+## Direction Brief
+
+Before making a major recommendation, lock a compact brief:
 
 ```text
-Art thesis:
-Experience form:
-Template smell:
-Structural intervention:
-Source studies:
-- [source] -> [observed relationship] -> [interface rule]
-- [source] -> [observed relationship] -> [interface rule]
-- [source] -> [observed relationship] -> [interface rule]
-Signature gesture:
+Subject and audience:
+Viewer task or role:
+First-glance perception:
+Dominant visual medium:
+Content shape:
+Productive tension:
+Existing visual problem:
+One memorable relationship:
 Usability guardrail:
+Evidence basis:
 ```
 
-Do not implement until the structural intervention changes layout, hierarchy, component behavior, image treatment, motion, or reading order.
+`Evidence basis` may come from user assets, content structure, domain conventions, a supplied reference, observed product behavior, cultural material, or artwork. Famous-art references are optional, not a quota.
 
-## What Artistic Means
+## Start From Content Shape
 
-An artistic artifact has:
+Choose structure from what the artifact contains:
 
-- a thesis, not only a mood;
-- a form such as exhibition, instrument, archive, manifesto, theatre, ritual, atlas, field study, machine, or impossible object;
-- one tension such as huge/small, light/dark, grid/rhythm, ornament/void, ordinary/impossible, control/gesture;
-- visible consequence in composition, type, image, material, and motion;
-- one memorable gesture;
-- clear usability.
+- **Narrative or argument:** sequence, editorial pacing, interruption, reveal.
+- **Catalog or portfolio:** index, archive, atlas, collection, comparison.
+- **Operational UI:** hierarchy, density, state, repeated action, confidence.
+- **Object or product:** inspection, scale, material, evidence, configuration.
+- **Data or research:** measurement, annotation, relationship, uncertainty.
+- **Event or campaign:** declaration, identity, rhythm, call to action.
 
-## Source Studies
+Do not force every subject into exhibition, manifesto, theatre, oversized type, or a hero-plus-cards layout.
 
-Use artworks as structural research, not costumes.
+## Choose The Medium Deliberately
 
-| Source | Relationship | Interface Rule |
-| --- | --- | --- |
-| Hokusai, The Great Wave | huge force vs tiny anchor | overscale one field/object while keeping identity/action small and stable |
-| Caravaggio | revelation through light | use a focused light event to reveal the primary action |
-| Mondrian | grid becomes rhythm | make grid intersections active states or route markers |
-| Matisse cut-outs | physical positive/negative placement | use flat shapes as masks and spatial holders |
-| Hilma af Klint | serial symbolic systems | create section glyphs or state symbols |
-| Rodchenko | diagonal type/image collision | organize reading through one editorial axis |
-| Duchamp | ordinary object reframed by context | invert one common UI object without breaking function |
-| Rothko | emotional field | make color areas serve pacing and feeling, not background decoration |
-| Degas | off-center observed crop | crop process/work as fragments caught in action |
-| Kusama | repetition as environment | use accumulation as spatial logic |
+Consider what should own the image:
 
-## Anti-Template Rules
+- authored or user-supplied photography and illustration;
+- generated bitmap artwork, textures, cutouts, or collage;
+- typography, grid, SVG, diagrams, or native UI components;
+- video, image sequence, canvas, WebGL, 3D model, or hybrid stage;
+- quiet product surfaces where content and controls are the visual material.
 
-Reject:
+Use procedural graphics only when their formal behavior carries meaning. Do not use a vague blob, point cloud, gradient field, or primitive character as a substitute for authored imagery.
 
-- hero + cards + sections;
-- centered headline plus generic CTA;
-- one repeated rounded card for every idea;
-- decorative blobs, random orbs, or stock gradients;
-- artist names without source-to-interface rules;
-- motion that only fades everything in;
-- black/gold "premium" with no ritual, material, or tension.
+## Source Study
 
-## Structural Interventions
+When a source is useful, extract a relationship rather than a costume:
 
-Pick one:
+```text
+[source] -> [observed relationship] -> [artifact rule]
+```
 
-- Poster Axis
-- Gallery Chamber
-- Archive Wall
-- Diagram System
-- Field Immersion
-- Impossible Object
-- Cut-Paper Stage
-- Living Instrument
-- Pinned Theatre
-- Serial Ritual
+Examples:
 
-The intervention must affect at least three of: hero, navigation, section layout, repeated content, CTA/contact, motion, typography, image treatment.
+- a supplied poster -> compressed type against a protected void -> reserve one empty field and push metadata to its edge;
+- a product screenshot -> dense controls with calm status hierarchy -> tighten spacing while using one high-contrast state channel;
+- an artwork -> small stable witness against an overwhelming field -> preserve one fixed anchor while the surrounding scale changes.
 
-## Score Before Final
+Read [references/artwork-study.md](references/artwork-study.md) only when art-history relationships would materially help. Do not name-drop sources that leave no visible consequence.
 
-Score 1-5 and revise if any key item is under 4:
+## Interaction Direction
 
-| Dimension | Pass Condition |
+Assign interaction a job before selecting an effect:
+
+- reveal information;
+- inspect detail;
+- compare states;
+- navigate a system;
+- transform meaning;
+- confirm an action.
+
+Ink displacement, masks, physical drag, image sequences, explosions, parallax, 3D movement, or typography can all be valid. None is a default. Avoid motion that merely makes the artifact look busy.
+
+## Critique Method
+
+When reviewing an existing artifact:
+
+1. Identify what the viewer notices first and whether that is correct.
+2. Find the largest structural mismatch before discussing polish.
+3. Separate content, composition, material, typography, interaction, and finish.
+4. Name the smallest change that would alter perception meaningfully.
+5. Preserve working conventions unless the visual problem requires replacing them.
+
+## Failure Conditions
+
+Revise when:
+
+- the direction could fit an unrelated subject by changing only the copy;
+- the primary visual is a generic decorative effect;
+- all information is placed into interchangeable cards;
+- imagery is atmospheric when the user needs to inspect a real product, person, place, or state;
+- interaction has no reading, navigation, inspection, or transformation job;
+- an experimental layout makes the core task harder to understand;
+- the recommendation consists only of palette, font, radius, shadow, or trend labels.
+
+## Quality Check
+
+Score only the dimensions relevant to the request:
+
+| Dimension | Pass condition |
 | --- | --- |
-| Composition | Authored focal path and spatial rhythm. |
-| Template Resistance | Cannot be reduced to common web blocks. |
-| Art Consequence | Source studies visibly change structure. |
-| Usability | Reading, navigation, and CTAs remain clear. |
-| Craft | Spacing, contrast, responsive behavior, and screenshots are intentional. |
+| Content fit | The visual system could not be transferred unchanged to an unrelated subject. |
+| Composition | The first focal path and protected empty space are intentional. |
+| Material choice | The selected medium can carry the required detail and emotion. |
+| Interaction meaning | Motion or interaction changes reading, state, inspection, or memory. |
+| Usability | Text, controls, and hierarchy remain clear. |
+| Originality | The result avoids both common templates and a new skill-imposed formula. |
 
-Report implementation evidence, verification, failed gates repaired, and remaining risks.
+Return the direction, the evidence behind it, the highest-impact changes, and any material limitations. Do not claim quality from intention alone.

@@ -1,3 +1,4 @@
-display_name: Artistic Visual Design Pro
-short_description: Directs art-led redesigns with structural rupture, source studies, motion meaning, and anti-template proof.
-default_prompt: Use artistic-visual-design-pro to redesign this artifact with an art thesis, experience form, source-study interface rules, one structural rupture, motion direction, screenshot verification, and proof that the result is not just colors, fonts, or cards.
+interface:
+  display_name: "Artistic Visual Design Pro"
+  short_description: "Build bounded high-craft visual surfaces"
+  default_prompt: "Use $artistic-visual-design-pro to design and implement this bounded screen, page, surface, or flow with authored assets, purposeful interaction, and rendered-browser validation."

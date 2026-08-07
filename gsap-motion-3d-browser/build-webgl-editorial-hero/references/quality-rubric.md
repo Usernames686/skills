@@ -19,9 +19,9 @@ Reject the result if any answer is no:
 5. Does the primary visual field use the same category of material and scale?
 6. Does typography preserve the same role, rhythm, and dominance?
 7. Does motion preserve the same pace and interaction intensity?
-8. Does mobile remain in the same visual genre?
+8. Do all declared viewports remain in the same visual genre?
 9. Were branding, copy, proprietary assets, and exact shapes changed?
-10. Were desktop and mobile screenshots compared against the reference?
+10. Were matched screenshots compared at every declared viewport?
 
 Score `1-5`; every dimension must reach `4`:
 
@@ -44,7 +44,7 @@ Reject the result if any answer is no:
 3. Is the first-frame gesture memorable without motion?
 4. Does the scene encode a subject-specific relationship?
 5. Does interaction reveal, measure, transform, stage, or reframe meaning?
-6. Is mobile intentionally recomposed?
+6. Are all declared viewports intentionally composed?
 7. Is the no-motion/no-WebGL state complete?
 8. Would a viewer struggle to call it a standard AI landing page?
 
@@ -67,7 +67,7 @@ When matching an immersive editorial raymarch homepage, restart if three or more
 
 ## Shared Screenshot Inspection
 
-Inspect desktop first viewport, desktop transition, mobile first viewport, and reduced-motion state.
+Inspect the default desktop first viewport, its transition, every additional declared viewport, and the reduced-motion state.
 
 Check:
 
@@ -87,7 +87,7 @@ If technical checks pass but the selected visual gate fails, do not ship.
 In Reference Fidelity Mode, inspect the implementation history or current artifact before accepting downstream work:
 
 - A recorded First Viewport Release Gate must exist.
-- Its desktop and mobile screenshots must use the required dimensions.
+- Its paired screenshots must use the same declared dimensions and matched state.
 - Every required first-viewport score must be at least `4/5`.
 - No blocking check may be waived because later sections look polished.
 
@@ -102,7 +102,7 @@ Reject the final page if any answer is no:
 3. Do typography, spacing, color, geometry, and motion follow consistent roles?
 4. Do section transitions share visible material or compositional logic?
 5. Are downstream visuals authored rather than placeholders?
-6. Does mobile preserve the concept through recomposition?
+6. Do additional declared viewports preserve the concept through recomposition?
 7. Are interactive, loading, reduced-motion, and fallback states finished?
 8. Were full-page screenshots inspected rather than only the hero?
 

@@ -14,13 +14,12 @@
 
 ## 1. Concept Divergence
 
-Create three concepts that cannot share the same DOM skeleton. Use this matrix:
+When the brief is genuinely open, consider at least two concepts with materially different structures or media. Do not create concept theater when a strong reference, asset, or subject relationship already points to one direction. Use this matrix as needed:
 
 | Concept | Experience form | Structural rupture | Scene role | Type behavior | Viewer action |
 | --- | --- | --- | --- | --- | --- |
 | A | choose one | axis/stage/field/object | what it proves | crop/mask/depth/scale | probe/drag/scroll/choose |
 | B | choose another | materially different | different meaning | different behavior | different action |
-| C | choose another | materially different | different meaning | different behavior | different action |
 
 Reject concepts differentiated only by color, shader equation, or font.
 
@@ -40,7 +39,7 @@ For a single hero, use one form deeply. For a fuller page, change section gramma
 
 ## 3. Source Distillation
 
-Study three sources as relationships, not style costumes:
+Use as many sources as materially help. Content, user assets, domain behavior, and supplied references all count as evidence. Extract relationships rather than style costumes:
 
 ```text
 [source] -> [observed relationship] -> [interface rule]
@@ -79,6 +78,8 @@ Choose based on the scene, not habit:
 - **Three.js:** staged objects, cameras, depth choreography, imported models, particles with spatial meaning, post-processing.
 - **SVG/Canvas 2D:** diagrams, topology, annotated paths, exact typographic or data geometry.
 - **DOM/CSS:** masks, editorial axes, type architecture, accessible controls, static poster composition.
+- **Authored imagery/2.5D:** illustrations, cutouts, collage, depth layers, local displacement, and parallax.
+- **Video/image sequence:** real temporal detail, character motion, material change, product rotation, or painterly animation.
 
 Combine engines only when each has a distinct job. A sophisticated result does not require every technology.
 
@@ -93,7 +94,7 @@ Run these before motion:
 3. **Type blackout:** hide the headline. The scene should still express the subject relation.
 4. **Reference swap:** imagine changing the topic. If the same layout still works unchanged, content fit is weak.
 5. **Grayscale test:** hierarchy must survive without accent color.
-6. **Mobile reorder:** define what appears first, second, and interactive on mobile; do not preserve desktop coordinates by default.
+6. **Viewport reorder:** for every additional supported viewport, define what appears first, second, and interactive; do not preserve desktop coordinates by default.
 
 ## 7. Motion Score
 
@@ -122,9 +123,9 @@ Derive lighting from geometry or material behavior. Use Fresnel, fog, bloom, gra
 
 Pause offscreen rendering, handle resize/context loss, smooth pointer input, and test a no-WebGL fallback. Check variance in the captured canvas screenshot region and pointer/scroll state changes. Do not treat zeroed `readPixels` after compositing as proof of a blank scene unless the context was created with `preserveDrawingBuffer`.
 
-## 9. Responsive Direction
+## 9. Viewport Direction
 
-- Recompose around touch, reading order, and crop rather than shrinking desktop.
+- When smaller or touch viewports are in scope, recompose around touch, reading order, and crop rather than shrinking desktop.
 - Keep the memorable gesture, but allow its mechanism to change.
 - Use stable dimensions, aspect ratios, and breakpoint-specific type sizes.
 - Keep long words and translated copy within bounds.

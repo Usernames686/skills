@@ -2,16 +2,16 @@
 
 面向 Codex 与 AI Coding Agent 的个人 Skill 集合。仓库按用途筛选并分类维护，重点覆盖高质量前端 UI、WebGL 叙事、GSAP 动效、产品页面模板、视觉内容生成与浏览器验证。
 
-当前收录 **55 个 Skill**。这不是本机 Skill 的完整镜像，而是一组适合公开复用的精选能力包。
+当前收录 **57 个 Skill**。这不是本机 Skill 的完整镜像，而是一组适合公开复用的精选能力包。
 
 ## 分类索引
 
 | 分类 | 数量 | 目录 | 适用场景 |
 | --- | ---: | --- | --- |
-| 创意视觉 / UI / 高端网页设计 | 18 | [creative-visual-ui](creative-visual-ui/) | 艺术指导、视觉系统、界面重构、风格化原型 |
+| 创意视觉 / UI / 高端网页设计 | 19 | [creative-visual-ui](creative-visual-ui/) | 艺术指导、视觉系统、界面重构、风格化原型 |
 | Web / App / 产品页面模板 | 13 | [web-app-product-templates](web-app-product-templates/) | 仪表盘、移动端、SaaS、定价页和业务工作台 |
 | 图片 / 视频 / 音频 / 动画内容 | 10 | [media-generation-animation](media-generation-animation/) | 海报、短视频、精灵动画、音频和内容生产 |
-| GSAP / Motion / 3D / 浏览器验证 | 14 | [gsap-motion-3d-browser](gsap-motion-3d-browser/) | WebGL、滚动叙事、动效编排、性能与浏览器验收 |
+| GSAP / Motion / 3D / 浏览器验证 | 15 | [gsap-motion-3d-browser](gsap-motion-3d-browser/) | WebGL、滚动叙事、动效编排、性能与浏览器验收 |
 
 ## 安装
 
@@ -63,6 +63,7 @@ cp -R gsap-motion-3d-browser/* ~/.codex/skills/
 | [critique](creative-visual-ui/critique/) | 对现有视觉稿或前端页面进行批评性检查并提出具体改进。 |
 | [design-brief](creative-visual-ui/design-brief/) | 将模糊需求整理为可执行的设计简报。 |
 | [design-taste-frontend](creative-visual-ui/design-taste-frontend/) | 为前端实现补充布局、排版、色彩和细节层面的设计判断。 |
+| [distill-interactive-reference](creative-visual-ui/distill-interactive-reference/) | 提炼交互参考的体验机制与感知强度，并将其转译为不复制身份、布局和素材的原创前端体验。 |
 | [finesse-ui](creative-visual-ui/finesse-ui/) | 构建高完成度品牌页、仪表盘、后台、工作流和电商界面，包含反廉价感规则、配色库和示例。 |
 | [gpt-taste](creative-visual-ui/gpt-taste/) | 提供通用视觉品味约束，减少默认模板和常见 AI 设计套路。 |
 | [high-end-visual-design](creative-visual-ui/high-end-visual-design/) | 面向高端品牌与展示型网页的视觉语言和表现力增强。 |
@@ -113,6 +114,7 @@ cp -R gsap-motion-3d-browser/* ~/.codex/skills/
 
 | Skill | 用途 |
 | --- | --- |
+| [blueprint-energy-webgl](gsap-motion-3d-browser/blueprint-energy-webgl/) | 将蓝图、线框或工程图转化为可交互的 WebGL 能量激活场景。 |
 | [build-immersive-webgl-story](gsap-motion-3d-browser/build-immersive-webgl-story/) | 构建 Three.js/WebGL、GSAP 与滚动叙事结合的电影感沉浸式网站，包含脚手架和验证脚本。 |
 | [build-webgl-editorial-hero](gsap-motion-3d-browser/build-webgl-editorial-hero/) | 构建编辑式 WebGL 首屏、程序化 Shader 场景和连贯的完整页面。 |
 | [gsap-core](gsap-motion-3d-browser/gsap-core/) | GSAP 基础 Tween、缓动、stagger、默认值与响应式动画。 |
@@ -146,4 +148,3 @@ cp -R gsap-motion-3d-browser/* ~/.codex/skills/
 - 保留 Skill 的目录结构，确保内部相对路径有效。
 - 更新已有 Skill 时同步其引用文件、脚本、模板和示例。
 - 使用前请查看各 Skill 的 `license` 字段或附带许可证文件。
-

@@ -1,210 +1,146 @@
 ---
 name: artistic-visual-design-pro
-description: Use when a website, portfolio, app screen, poster, deck, brand page, dashboard, or interface needs a serious art-led redesign, anti-template critique, artwork-derived visual system, Awwwards-level composition, GSAP-ready motion direction, or proof that the result is not just colors, fonts, cards, or generic AI decoration.
+description: "Implement or substantially redesign a bounded high-craft visual surface: a website screen, product surface, portfolio section, launch page, poster, deck, or interface flow. Use when the user expects code or an artifact change plus art-led composition, real asset treatment, meaningful interaction, and browser-verified quality. Prefer artistic-experience-director for complete multi-section sites and build-immersive-webgl-story for original scroll-driven WebGL worlds."
 ---
 
 # Artistic Visual Design Pro
 
-## Core Standard
+Implement a visual system that changes perception and remains usable. This skill is for a bounded surface or a focused redesign, not a fixed “Awwwards” recipe.
 
-This skill is for art direction that changes structure. It fails if the result is only a nicer skin.
+## Scope And Routing
 
-For full websites, portfolios, landing pages, and GSAP motion experiences, prefer the stronger sibling skill `artistic-experience-director` when available. If only this skill is loaded, follow the same core standard here: the artifact must have thesis, experience form, structural rupture, source-study consequences, and screenshot verification.
+Use this skill when the output is a coded artifact or a concrete visual redesign with a bounded surface:
 
-## What Counts As Artistic
+- one screen or hero;
+- a product surface, dashboard view, or workflow step;
+- a portfolio or brand section;
+- a poster/deck page;
+- a focused interaction or visual treatment.
 
-An artistic design is not a page that "looks like art." It is a designed perception system:
+Use `artistic-experience-director` when the task spans a complete website, several page grammars, a portfolio system, or a major design system. Use `build-immersive-webgl-story` for original multi-scene scroll narratives. Use `build-webgl-editorial-hero` when the primary deliverable is a reference-sensitive WebGL opening.
 
-- **Thesis:** one emotional and structural idea.
-- **Form:** the content becomes an exhibition, instrument, field study, manifesto, atlas, theatre, machine, ritual, archive, or impossible object.
-- **Tension:** preserve one conflict such as huge/small, light/dark, grid/rhythm, ornament/void, ordinary/impossible, control/gesture.
-- **Consequence:** composition, type, image, motion, and components visibly change because of the thesis.
-- **Memory:** the first viewport contains one gesture a viewer can remember.
-- **Usefulness:** navigation, reading, CTAs, and responsive behavior remain clear.
+## Freedom Principle
 
-If the work can still be summarized as "hero + cards + sections," redesign.
+Set low freedom only for runtime integrity, readability, accessibility, asset correctness, and verification. Leave high freedom for layout, color, type, medium, source material, and interaction.
 
-## Mandatory Contract Before Implementation
+Do not require famous-art references, one structural rupture, one color family, a dark theme, WebGL, GSAP, cards, or any specific effect. The content, audience, reference, and available assets decide those choices.
 
-State this before editing or generating:
+## Before Editing
 
-```text
-Art thesis:
-Experience form:
-Viewer role:
-Current template smell:
-Structural rupture:
-Source studies:
-- [source] -> [observed relationship] -> [interface rule]
-- [source] -> [observed relationship] -> [interface rule]
-- [source] -> [observed relationship] -> [interface rule]
-Signature gesture:
-Motion role:
-Static screenshot promise:
-```
-
-Do not start implementation until the `Structural rupture` changes layout, DOM, interaction, section grammar, or content form.
-
-## Absolute Failure Conditions
-
-Reject and redesign if any are true:
-
-- Only colors, fonts, radius, shadows, gradients, grain, or decorative backgrounds changed.
-- The hero remains a standard centered headline or left-copy/right-image split without rupture.
-- Most content remains in one repeated rounded card component.
-- Famous artists are named but do not control layout, motion, interaction, or pacing.
-- Motion is only fade-ins, hover wobble, sparkle, or unrelated parallax.
-- The first screenshot could be mistaken for a generic AI-generated portfolio, SaaS page, or template.
-- The design has no authored tension.
-
-## Experience Forms
-
-Pick one primary form and let it control structure.
-
-| Form | Best For | Required Structure |
-| --- | --- | --- |
-| Exhibition | portfolio, artist, studio, luxury | staged rooms, light pools, labels, object hierarchy |
-| Instrument | AI/product/tool/technical work | measurements, gauges, states, operator controls |
-| Field Study | research, process, experimental personal sites | annotations, specimens, coordinates, logs |
-| Manifesto | campaigns, strong POV, launches | oversized declarations, axis, compression |
-| Atlas | many works or systems | maps, routes, indexes, layered categories |
-| Theatre | story/reveal/product transformation | pinned scenes, curtains, masks, timing |
-| Machine | AI, automation, data systems | parts, loops, diagrams, causality |
-| Ritual | premium, poetic, invitation | repeated gestures, pauses, symbolic transitions |
-| Archive | portfolios, case studies, personal history | slips, timestamps, records, fragments |
-| Impossible Object | surreal or memorable brand | one familiar UI object displaced or contradicted |
-
-## Artwork-Derived Source Studies
-
-Use artworks as relationship research, not style costumes.
-
-| Source | Relationship To Extract | Interface Rule |
-| --- | --- | --- |
-| Hokusai, The Great Wave | huge foreground force vs tiny stable anchor | overscale one object/field; keep identity or CTA small and stable |
-| Caravaggio, The Supper at Emmaus | recognition through light and edge tension | reveal the main action inside a focused light event |
-| Mondrian, Broadway Boogie Woogie | grid becomes rhythm | make grid intersections active state or route markers |
-| Matisse cut-outs | positive/negative physical placement | use flat masks that crop, hold, and interrupt content |
-| Hilma af Klint diagrams | serial symbols evolving by state | create semantic glyph families for navigation or sections |
-| Rodchenko posters | diagonal type/image collision | force reading through one editorial axis |
-| Duchamp readymades | ordinary object becomes conceptual by context | reframe one common UI component without breaking function |
-| Rothko fields | slow emotional color with soft edges | make sections emotional fields, not decorative backgrounds |
-| Degas crops | off-center instant and backstage view | crop work/process as observed fragments |
-| Kusama repetition | accumulation becomes environment | use repeated marks as spatial logic with calm control islands |
-| Bauhaus diagrams | functional geometry | make controls honest, legible, and system-shaped |
-| Kandinsky point-line-plane | visual score | assign shapes/lines to states, intensity, or categories |
-
-## Structural Interventions
-
-Choose one and implement it deeply:
-
-| Intervention | What Must Change |
-| --- | --- |
-| Poster Axis | One diagonal, vertical, or broken editorial axis organizes type and media. |
-| Gallery Chamber | Content sits in staged rooms with labels, distance, and light. |
-| Archive Wall | Work appears as records, slips, fragments, plates, and timestamps. |
-| Diagram System | UI becomes a meaningful map of nodes, routes, symbols, and states. |
-| Field Immersion | Color/light/material field changes by section and reading pace. |
-| Impossible Object | One ordinary component is scaled, displaced, renamed, or contradicted. |
-| Cut-Paper Stage | Large flat forms crop and hold content like placed material. |
-| Living Instrument | Cursor, scroll, counters, or controls measure the page-world. |
-| Pinned Theatre | Scroll stages changing scenes, masks, media, and copy. |
-
-The intervention must affect at least three of: hero, navigation, section layout, work presentation, CTA/contact, motion, typography, image treatment.
-
-## Anti-Template Checker
-
-| Smell | Why It Fails | Repair |
-| --- | --- | --- |
-| Purple/blue gradient hero | default AI SaaS | replace with field, chamber, axis, or object logic |
-| Floating rounded cards everywhere | generic shell | use records, plates, walls, maps, stages, strips |
-| Abstract blobs/orbs | decoration without meaning | use light, symbolic geometry, crop, or material field |
-| Bento grid without narrative | modern but empty | assign each module a role in evidence, route, or rhythm |
-| Artist names in prose | name-dropping | require source -> relationship -> interface rule |
-| Motion on everything | fake sophistication | one compositional motion system |
-| Black/gold luxury | lazy premium | add ritual, material logic, and tension between ornament and silence |
-
-## Frontend Art Tokens
-
-Define tokens before major CSS:
-
-```css
-:root {
-  --field: 18 18 16;
-  --ink: 244 238 226;
-  --accent: 238 82 56;
-  --light: 255 219 164;
-  --rule: 1px;
-  --void-ratio: 0.38;
-  --crop-force: 0.62;
-  --symbol-scale: 1;
-  --grain-opacity: 0.08;
-  --motion-long: 1200ms;
-  --motion-short: 420ms;
-}
-```
-
-Token use rules:
-
-- `--field` and `--light` stage content; they are not random gradients.
-- `--void-ratio` protects deliberate empty space.
-- `--crop-force` must affect masks, image overflow, hero scale, or section cuts.
-- `--symbol-scale` must affect a semantic glyph/state system.
-- Motion tokens must be shared across components.
-
-## Motion Direction
-
-Motion must do one of these jobs: reveal, measure, collect, transform, interrupt, stage, or reframe.
-
-For GSAP-rich work:
-
-- Use a master `gsap.timeline()` for entrance choreography.
-- Use `ScrollTrigger` for pinned scenes, scrubbed changes, masks, and section state.
-- Use shared easing and duration tokens.
-- Respect `prefers-reduced-motion`.
-- Keep critical content visible without JavaScript.
-- Avoid blank pinned screenshots.
-
-## Required Redesign Workflow
-
-1. Diagnose the current template smell.
-2. Choose experience form and viewer role.
-3. Pick one structural intervention.
-4. Map three source studies into interface rules.
-5. Replace at least one DOM/layout pattern.
-6. Build static composition.
-7. Add motion only where it changes meaning.
-8. Inspect screenshots on desktop and mobile when possible.
-9. If it still reads as template, make a larger structural move.
-
-## Scorecard
-
-Score 1-5. Fail if Composition, Template Resistance, or Art Consequence is under 4.
-
-| Dimension | Pass Condition |
-| --- | --- |
-| Composition | Clear authored focal path and spatial system. |
-| Template Resistance | Cannot be reduced to common landing-page blocks. |
-| Art Consequence | Source studies visibly control structure, not decoration. |
-| Motion Meaning | Motion changes reading, state, pacing, or memory. |
-| Content Fit | The form matches the user's actual content and audience. |
-| Usability | Navigation, CTA, reading, and responsive behavior remain clear. |
-| Craft | Spacing, contrast, performance, and screenshots are intentional. |
-
-## Output Format
-
-After implementation or critique:
+Write a compact implementation brief:
 
 ```text
-Implementation evidence:
-- [file/selector/component] -> [structural change]
-Verification:
-- [browser/screenshot/test result]
-Quality gate:
-- Composition:
-- Template Resistance:
-- Art Consequence:
-- Motion Meaning:
-Remaining risks:
+Subject and audience:
+Viewer task:
+Current artifact and largest mismatch:
+Desired first-glance event:
+Register: product / brand / editorial / deck / other
+Dominant medium:
+Layout or content-shape change:
+Interaction job:
+Asset plan and fallback:
+Target viewports:
+Acceptance evidence:
 ```
 
-Never claim the work is artistic because it intends to be. Prove it through visible structure, source-study consequence, and verified screenshots.
+For a supplied URL or screenshot, inspect it at the actual target viewport and extract relationships rather than copying identity, copy, logo, or proprietary assets.
+
+## Register Selection
+
+Choose the visual grammar that matches the task:
+
+- **Product:** density, state semantics, focus, repeated actions, trustworthy hierarchy.
+- **Brand:** identity, material, campaign rhythm, memorable gesture, clear action.
+- **Editorial:** pacing, image crop, annotation, reading order, section rhythm.
+- **Deck:** projection legibility, slide rhythm, evidence placement, keyboard navigation.
+- **Experimental:** a specific subject rule must explain the unusual interaction.
+
+A product UI should not become a poster, and a brand surface should not inherit dashboard card soup merely because both are “premium.”
+
+## Asset And Medium Policy
+
+Prefer the most specific available material:
+
+1. user-provided or licensed assets;
+2. generated bitmap artwork, textures, cutouts, or variants;
+3. authored SVG, Canvas, DOM, WebGL, video, image sequences, or 3D models;
+4. procedural visuals only when their behavior expresses the subject.
+
+Inspect dimensions, alpha, crop, color space, loading state, and failure behavior before staging. Do not use blur, bloom, particles, gradient blobs, or primitive characters as replacements for a missing real subject when the viewer needs to inspect it.
+
+If a character or object has only one still image, use it as a cutout, staged plate, controlled parallax layer, or restrained material animation. Do not imply a convincing walk, facial animation, or physical simulation without sequence frames, video, a model, or a rig. State that limitation and design around it.
+
+## Composition Contract
+
+Build the static frame before motion:
+
+- identify the focal subject and its viewport share;
+- protect one deliberate empty region;
+- define foreground, middle distance, and background when depth matters;
+- place type in relation to the subject, not in a default centered block;
+- keep fixed navigation subordinate and readable;
+- make every repeated element a record, specimen, control, route, or meaningful grouping rather than a generic card.
+
+Change at least one structural relationship when the current artifact is generic: crop, stage, axis, route, record format, reading order, image treatment, or control grammar. Do not add a rupture for its own sake.
+
+## Interaction Score
+
+Assign every motion or interaction a job:
+
+- reveal;
+- inspect;
+- compare;
+- navigate;
+- measure;
+- collect;
+- transform;
+- resolve.
+
+Select from the medium that can perform the job: mask, ink, drag, image sequence, staged cut, portal, 2.5D parallax, 3D camera, typography, or quiet state transition. Use one primary motion hierarchy; do not animate every layer with equal intensity. Scroll-linked motion should be reversible unless the content requires a discrete commit.
+
+For GSAP or ScrollTrigger work, use top-level timelines, direct scrub mapping for causality, transforms and opacity for performance, and reduced-motion branches.
+
+## Implementation Workflow
+
+1. Inspect the repository, existing visual conventions, assets, runtime, and browser tooling.
+2. Capture a baseline screenshot if the artifact already exists.
+3. Choose the register, medium, content shape, and acceptance viewports.
+4. Build or repair the static composition and semantic DOM first.
+5. Add the smallest meaningful interaction that changes reading or state.
+6. Add supporting motion, asset loading, focus states, error states, and fallback behavior.
+7. Test real assets and missing-asset behavior; do not leave placeholders in the main visual.
+8. Capture opening, intermediate, and ending states at the declared viewports.
+9. Correct the three largest perceptual mismatches before micro-polish.
+10. Run the project build and relevant browser checks.
+
+Honor the user's viewport scope. If the user explicitly asks for desktop only, prioritize desktop while still preventing catastrophic overflow or unusable controls; do not invent a mobile redesign that changes the concept.
+
+## Anti-Template Review
+
+Reject and redesign when:
+
+- the result can be summarized as hero, cards, sections, and a generic CTA;
+- the main change is palette, font, radius, shadow, gradient, grain, or background decoration;
+- real content is hidden behind atmospheric imagery;
+- a repeated card or bento grid has no distinct role;
+- animation is only fade-up, hover wobble, sparkle, or unrelated parallax;
+- controls do not look or behave like controls;
+- the first viewport has no authored focal path;
+- the chosen effect is disconnected from the subject or available assets;
+- text, controls, or dynamic labels overlap, clip, or shift layout.
+
+## Quality Gate
+
+Score 1-5 only after rendered inspection:
+
+| Dimension | Pass condition |
+| --- | --- |
+| Content fit | Structure and medium follow the subject and audience. |
+| Composition | Static opening, middle, and ending are intentional. |
+| Material | Assets are specific, crisp, correctly cropped, and loaded. |
+| Interaction meaning | Motion changes reading, state, inspection, or memory. |
+| System coherence | Type, spacing, controls, states, and color share rules. |
+| Usability | Reading, focus, navigation, and actions remain clear. |
+| Performance | No unnecessary allocations, blank canvas, or avoidable heavy layers. |
+
+Do not average away a weak core dimension. Report files changed, screenshots and states checked, build result, quality scores, and remaining limitations.

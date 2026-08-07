@@ -1,4 +1,4 @@
 interface:
   display_name: "WebGL Editorial Hero"
-  short_description: "Build reference-faithful, high-craft WebGL webpages"
-  default_prompt: "Use $build-webgl-editorial-hero to match this reference with a high-craft first viewport, then carry the same authored visual system, typography, material, motion, and responsive quality through the full webpage."
+  short_description: "Build authored, reference-sensitive interactive openings"
+  default_prompt: "Use $build-webgl-editorial-hero to create an authored, reference-sensitive interactive opening and coherent webpage using the media and rendering architecture best suited to the visible idea."

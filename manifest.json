@@ -38,6 +38,12 @@
     {
         "category": "creative-visual-ui",
         "categoryLabel": "Creative Visual / UI / High-End Web Design",
+        "name": "distill-interactive-reference",
+        "folder": "creative-visual-ui/distill-interactive-reference"
+    },
+    {
+        "category": "creative-visual-ui",
+        "categoryLabel": "Creative Visual / UI / High-End Web Design",
         "name": "finesse-ui",
         "folder": "creative-visual-ui/finesse-ui"
     },
@@ -244,6 +250,12 @@
         "categoryLabel": "Image / Video / Audio / Animation Content",
         "name": "video-shortform",
         "folder": "media-generation-animation/video-shortform"
+    },
+    {
+        "category": "gsap-motion-3d-browser",
+        "categoryLabel": "GSAP / Motion / 3D / Browser Verification",
+        "name": "blueprint-energy-webgl",
+        "folder": "gsap-motion-3d-browser/blueprint-energy-webgl"
     },
     {
         "category": "gsap-motion-3d-browser",

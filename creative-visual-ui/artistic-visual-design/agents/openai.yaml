@@ -1,3 +1,4 @@
-display_name: Artistic Visual Design
-short_description: Creates art-led visual directions with thesis, source studies, structural intervention, and anti-template checks.
-default_prompt: Use artistic-visual-design to define an art thesis, source-study interface rules, one structural intervention, usability guardrails, and anti-template verification for this artifact.
+interface:
+  display_name: "Artistic Visual Design"
+  short_description: "Develop focused, content-led visual direction"
+  default_prompt: "Use $artistic-visual-design to develop a focused visual direction or critique for this artifact, grounded in its content, audience, medium, and interaction needs."

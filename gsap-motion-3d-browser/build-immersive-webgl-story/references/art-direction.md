@@ -1,6 +1,6 @@
 # Art Direction
 
-Use this for original work or when a reference leaves important decisions open.
+Use this to define every project's original visual world before implementation.
 
 ## Begin With Perception
 
@@ -81,7 +81,7 @@ Ambient motion should not compete with reading. Different layers should not all 
 
 ## Asset Authorship
 
-Use user-provided, licensed, generated, or original assets. Create subject-specific images, textures, mattes, sprites, or models when they carry the composition. Avoid generic stock and do not scrape proprietary reference assets.
+Use user-provided, licensed, generated, or original assets. Create subject-specific images, textures, mattes, sprites, or models when they carry the composition. Avoid generic stock and do not scrape or copy third-party site assets.
 
 ## Anti-Template Review
 
